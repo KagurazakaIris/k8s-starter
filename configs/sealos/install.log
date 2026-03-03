@@ -1,0 +1,1476 @@
+
+2026-03-03T02:53:41 info Start to create a new cluster: master [192.168.4.112 192.168.4.113 192.168.4.114], worker [192.168.4.115 192.168.4.116 192.168.4.117], registry 192.168.4.112
+2026-03-03T02:53:41 info Executing pipeline Check in CreateProcessor.
+2026-03-03T02:53:41 info checker:hostname [192.168.4.112:22 192.168.4.113:22 192.168.4.114:22 192.168.4.115:22 192.168.4.116:22 192.168.4.117:22]
+2026-03-03T02:53:44 info checker:timeSync [192.168.4.112:22 192.168.4.113:22 192.168.4.114:22 192.168.4.115:22 192.168.4.116:22 192.168.4.117:22]
+2026-03-03T02:53:46 info checker:containerd [192.168.4.112:22 192.168.4.113:22 192.168.4.114:22 192.168.4.115:22 192.168.4.116:22 192.168.4.117:22]
+2026-03-03T02:53:47 info Executing pipeline PreProcess in CreateProcessor.
+2026-03-03T02:53:47 info Executing pipeline RunConfig in CreateProcessor.
+2026-03-03T02:53:47 info Executing pipeline MountRootfs in CreateProcessor.
+[1/1]copying files to 192.168.4.114:22  93% [=============> ] (15/16, 382 it/s) [0s:0s]192.168.4.115:22	2026-03-03T02:54:06 info render /var/lib/sealos/data/default/rootfs/etc/config.toml from /var/lib/sealos/data/default/rootfs/etc/config.toml.tmpl completed
+192.168.4.115:22	2026-03-03T02:54:06 info render /var/lib/sealos/data/default/rootfs/etc/containerd.service from /var/lib/sealos/data/default/rootfs/etc/containerd.service.tmpl completed
+192.168.4.115:22	2026-03-03T02:54:06 info render /var/lib/sealos/data/default/rootfs/etc/hosts.toml from /var/lib/sealos/data/default/rootfs/etc/hosts.toml.tmpl completed
+192.168.4.115:22	2026-03-03T02:54:06 info render /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.service from /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.service.tmpl completed
+192.168.4.115:22	2026-03-03T02:54:06 info render /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.yaml from /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.yaml.tmpl completed
+192.168.4.115:22	2026-03-03T02:54:06 info render /var/lib/sealos/data/default/rootfs/etc/kubelet.service from /var/lib/sealos/data/default/rootfs/etc/kubelet.service.tmpl completed
+192.168.4.115:22	2026-03-03T02:54:06 info render /var/lib/sealos/data/default/rootfs/etc/registry.service from /var/lib/sealos/data/default/rootfs/etc/registry.service.tmpl completed
+192.168.4.115:22	2026-03-03T02:54:06 info render /var/lib/sealos/data/default/rootfs/etc/registry.yml from /var/lib/sealos/data/default/rootfs/etc/registry.yml.tmpl completed
+192.168.4.115:22        2026-03-03T02:54:06 info render /var/lib/sealos/data/default/rootfs/etc/registry_config.yml from /var/lib/sealos/data/default/rootfs/etc/registry_config.yml.tmpl completed
+192.168.4.115:22        2026-03-03T02:54:06 info render /var/lib/sealos/data/default/rootfs/etc/systemd/system/kubelet.service.d/10-kubeadm.conf from /var/lib/sealos/data/default/rootfs/etc/systemd/system/kubelet.service.d/10-kubeadm.conf.tmpl completed
+192.168.4.117:22es to 192026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/config.toml from /var/lib/sealos/data/default/rootfs/etc/config.toml.tmpl completed
+192.168.4.117:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/containerd.service from /var/lib/sealos/data/default/rootfs/etc/containerd.service.tmpl completed
+192.168.4.117:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/hosts.toml from /var/lib/sealos/data/default/rootfs/etc/hosts.toml.tmpl completed
+192.168.4.117:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.service from /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.service.tmpl completed
+192.168.4.117:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.yaml from /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.yaml.tmpl completed
+192.168.4.117:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/kubelet.service from /var/lib/sealos/data/default/rootfs/etc/kubelet.service.tmpl completed
+192.168.4.117:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry.service from /var/lib/sealos/data/default/rootfs/etc/registry.service.tmpl completed
+192.168.4.117:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry.yml from /var/lib/sealos/data/default/rootfs/etc/registry.yml.tmpl completed
+192.168.4.117:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry_config.yml from /var/lib/sealos/data/default/rootfs/etc/registry_config.yml.tmpl completed
+192.168.4.117:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/systemd/system/kubelet.service.d/10-kubeadm.conf from /var/lib/sealos/data/default/rootfs/etc/systemd/system/kubelet.service.d/10-kubeadm.conf.tmpl completed
+192.168.4.113:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/config.toml from /var/lib/sealos/data/default/rootfs/etc/config.toml.tmpl completed
+192.168.4.113:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/containerd.service from /var/lib/sealos/data/default/rootfs/etc/containerd.service.tmpl completed
+192.168.4.113:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/hosts.toml from /var/lib/sealos/data/default/rootfs/etc/hosts.toml.tmpl completed
+192.168.4.113:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.service from /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.service.tmpl completed
+192.168.4.113:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.yaml from /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.yaml.tmpl completed
+192.168.4.113:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/kubelet.service from /var/lib/sealos/data/default/rootfs/etc/kubelet.service.tmpl completed
+192.168.4.113:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry.service from /var/lib/sealos/data/default/rootfs/etc/registry.service.tmpl completed
+192.168.4.113:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry.yml from /var/lib/sealos/data/default/rootfs/etc/registry.yml.tmpl completed
+192.168.4.113:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry_config.yml from /var/lib/sealos/data/default/rootfs/etc/registry_config.yml.tmpl completed
+192.168.4.113:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/systemd/system/kubelet.service.d/10-kubeadm.conf from /var/lib/sealos/data/default/rootfs/etc/systemd/system/kubelet.service.d/10-kubeadm.conf.tmpl completed
+192.168.4.114:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/config.toml from /var/lib/sealos/data/default/rootfs/etc/config.toml.tmpl completed
+192.168.4.114:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/containerd.service from /var/lib/sealos/data/default/rootfs/etc/containerd.service.tmpl completed
+192.168.4.114:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/hosts.toml from /var/lib/sealos/data/default/rootfs/etc/hosts.toml.tmpl completed
+192.168.4.114:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.service from /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.service.tmpl completed
+192.168.4.114:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.yaml from /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.yaml.tmpl completed
+192.168.4.114:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/kubelet.service from /var/lib/sealos/data/default/rootfs/etc/kubelet.service.tmpl completed
+192.168.4.114:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry.service from /var/lib/sealos/data/default/rootfs/etc/registry.service.tmpl completed
+192.168.4.114:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry.yml from /var/lib/sealos/data/default/rootfs/etc/registry.yml.tmpl completed
+192.168.4.114:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry_config.yml from /var/lib/sealos/data/default/rootfs/etc/registry_config.yml.tmpl completed
+192.168.4.114:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/systemd/system/kubelet.service.d/10-kubeadm.conf from /var/lib/sealos/data/default/rootfs/etc/systemd/system/kubelet.service.d/10-kubeadm.conf.tmpl completed
+192.168.4.112:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/config.toml from /var/lib/sealos/data/default/rootfs/etc/config.toml.tmpl completed
+192.168.4.112:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/containerd.service from /var/lib/sealos/data/default/rootfs/etc/containerd.service.tmpl completed
+192.168.4.112:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/hosts.toml from /var/lib/sealos/data/default/rootfs/etc/hosts.toml.tmpl completed
+192.168.4.112:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.service from /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.service.tmpl completed
+192.168.4.112:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.yaml from /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.yaml.tmpl completed
+192.168.4.112:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/kubelet.service from /var/lib/sealos/data/default/rootfs/etc/kubelet.service.tmpl completed
+192.168.4.112:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry.service from /var/lib/sealos/data/default/rootfs/etc/registry.service.tmpl completed
+192.168.4.112:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry.yml from /var/lib/sealos/data/default/rootfs/etc/registry.yml.tmpl completed
+192.168.4.112:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry_config.yml from /var/lib/sealos/data/default/rootfs/etc/registry_config.yml.tmpl completed
+192.168.4.112:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/systemd/system/kubelet.service.d/10-kubeadm.conf from /var/lib/sealos/data/default/rootfs/etc/systemd/system/kubelet.service.d/10-kubeadm.conf.tmpl completed
+192.168.4.116:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/config.toml from /var/lib/sealos/data/default/rootfs/etc/config.toml.tmpl completed
+192.168.4.116:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/containerd.service from /var/lib/sealos/data/default/rootfs/etc/containerd.service.tmpl completed
+192.168.4.116:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/hosts.toml from /var/lib/sealos/data/default/rootfs/etc/hosts.toml.tmpl completed
+192.168.4.116:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.service from /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.service.tmpl completed
+192.168.4.116:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.yaml from /var/lib/sealos/data/default/rootfs/etc/image-cri-shim.yaml.tmpl completed
+192.168.4.116:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/kubelet.service from /var/lib/sealos/data/default/rootfs/etc/kubelet.service.tmpl completed
+192.168.4.116:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry.service from /var/lib/sealos/data/default/rootfs/etc/registry.service.tmpl completed
+192.168.4.116:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry.yml from /var/lib/sealos/data/default/rootfs/etc/registry.yml.tmpl completed
+192.168.4.116:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/registry_config.yml from /var/lib/sealos/data/default/rootfs/etc/registry_config.yml.tmpl completed
+192.168.4.116:22	2026-03-03T02:54:07 info render /var/lib/sealos/data/default/rootfs/etc/systemd/system/kubelet.service.d/10-kubeadm.conf from /var/lib/sealos/data/default/rootfs/etc/systemd/system/kubelet.service.d/10-kubeadm.conf.tmpl completed
+2026-03-03T02:54:09 info Executing pipeline MirrorRegistry in CreateProcessor.         
+2026-03-03T02:54:09 info trying default http mode to sync images to hosts [192.168.4.112:22]
+2026-03-03T02:54:40 info Executing pipeline Bootstrap in CreateProcessor
+192.168.4.114:22	 INFO [2026-03-03 02:54:40] >> Check port kubelet port 10249..10259, reserved port 5050..5054 inuse. Please wait... 
+192.168.4.117:22	 INFO [2026-03-03 02:54:40] >> Check port kubelet port 10249..10259, reserved port 5050..5054 inuse. Please wait... 
+192.168.4.112:22	 INFO [2026-03-03 02:54:40] >> Check port kubelet port 10249..10259, reserved port 5050..5054 inuse. Please wait... 
+192.168.4.115:22	 INFO [2026-03-03 02:54:40] >> Check port kubelet port 10249..10259, reserved port 5050..5054 inuse. Please wait... 
+192.168.4.116:22	 INFO [2026-03-03 02:54:40] >> Check port kubelet port 10249..10259, reserved port 5050..5054 inuse. Please wait... 
+192.168.4.113:22	 INFO [2026-03-03 02:54:40] >> Check port kubelet port 10249..10259, reserved port 5050..5054 inuse. Please wait... 
+192.168.4.113:22	 INFO [2026-03-03 02:54:41] >> check root,port,cri success 
+192.168.4.114:22	 INFO [2026-03-03 02:54:41] >> check root,port,cri success 
+192.168.4.112:22	 INFO [2026-03-03 02:54:41] >> check root,port,cri success 
+192.168.4.117:22	 INFO [2026-03-03 02:54:41] >> check root,port,cri success 
+192.168.4.115:22	 INFO [2026-03-03 02:54:41] >> check root,port,cri success 
+192.168.4.116:22	 INFO [2026-03-03 02:54:41] >> check root,port,cri success 
+192.168.4.112:22	2026-03-03T02:54:43 info domain sealos.hub:192.168.4.112 append success
+192.168.4.116:22	2026-03-03T02:54:43 info domain sealos.hub:192.168.4.112 append success
+192.168.4.117:22	2026-03-03T02:54:43 info domain sealos.hub:192.168.4.112 append success
+192.168.4.115:22	2026-03-03T02:54:44 info domain sealos.hub:192.168.4.112 append success
+192.168.4.114:22	2026-03-03T02:54:44 info domain sealos.hub:192.168.4.112 append success
+192.168.4.113:22	2026-03-03T02:54:44 info domain sealos.hub:192.168.4.112 append success
+192.168.4.112:22es to 19Created symlink /etc/systemd/system/multi-user.target.wants/registry.service → /etc/systemd/system/registry.service.
+192.168.4.112:22	 INFO [2026-03-03 02:54:46] >> Health check registry! 
+192.168.4.112:22	 INFO [2026-03-03 02:54:46] >> registry is running 
+192.168.4.112:22	 INFO [2026-03-03 02:54:46] >> init registry success 
+192.168.4.112:22	2026-03-03T02:54:46 info domain apiserver.cluster.local:192.168.4.112 append success
+192.168.4.113:22	2026-03-03T02:54:46 info domain apiserver.cluster.local:192.168.4.112 append success
+192.168.4.114:22	2026-03-03T02:54:46 info domain apiserver.cluster.local:192.168.4.112 append success
+192.168.4.115:22	2026-03-03T02:54:46 info domain apiserver.cluster.local:10.103.97.2 append success
+192.168.4.117:22	2026-03-03T02:54:47 info domain apiserver.cluster.local:10.103.97.2 append success
+192.168.4.116:22	2026-03-03T02:54:47 info domain apiserver.cluster.local:10.103.97.2 append success
+192.168.4.117:22	2026-03-03T02:54:47 info domain lvscare.node.ip:192.168.4.117 append success
+192.168.4.116:22	2026-03-03T02:54:47 info domain lvscare.node.ip:192.168.4.116 append success
+192.168.4.115:22	2026-03-03T02:54:47 info domain lvscare.node.ip:192.168.4.115 append success
+192.168.4.117:22	Created symlink /etc/systemd/system/multi-user.target.wants/containerd.service → /etc/systemd/system/containerd.service.
+192.168.4.115:22	Created symlink /etc/systemd/system/multi-user.target.wants/containerd.service → /etc/systemd/system/containerd.service.
+192.168.4.114:22	Created symlink /etc/systemd/system/multi-user.target.wants/containerd.service → /etc/systemd/system/containerd.service.
+192.168.4.113:22	Created symlink /etc/systemd/system/multi-user.target.wants/containerd.service → /etc/systemd/system/containerd.service.
+192.168.4.112:22	Created symlink /etc/systemd/system/multi-user.target.wants/containerd.service → /etc/systemd/system/containerd.service.
+192.168.4.116:22	Created symlink /etc/systemd/system/multi-user.target.wants/containerd.service → /etc/systemd/system/containerd.service.
+192.168.4.117:22	 INFO [2026-03-03 02:54:51] >> Health check containerd! 
+192.168.4.115:22	 INFO [2026-03-03 02:54:51] >> Health check containerd! 
+192.168.4.114:22	 INFO [2026-03-03 02:54:51] >> Health check containerd! 
+192.168.4.117:22	 INFO [2026-03-03 02:54:52] >> containerd is running 
+192.168.4.117:22	 INFO [2026-03-03 02:54:52] >> init containerd success 
+192.168.4.115:22	 INFO [2026-03-03 02:54:52] >> containerd is running 
+192.168.4.115:22	 INFO [2026-03-03 02:54:52] >> init containerd success 
+192.168.4.117:22	Created symlink /etc/systemd/system/multi-user.target.wants/image-cri-shim.service → /etc/systemd/system/image-cri-shim.service.
+192.168.4.116:22	 INFO [2026-03-03 02:54:52] >> Health check containerd! 
+192.168.4.115:22	Created symlink /etc/systemd/system/multi-user.target.wants/image-cri-shim.service → /etc/systemd/system/image-cri-shim.service.
+192.168.4.113:22	 INFO [2026-03-03 02:54:52] >> Health check containerd! 
+192.168.4.112:22	 INFO [2026-03-03 02:54:52] >> Health check containerd! 
+192.168.4.116:22	 INFO [2026-03-03 02:54:52] >> containerd is running 
+192.168.4.116:22	 INFO [2026-03-03 02:54:52] >> init containerd success 
+192.168.4.116:22	Created symlink /etc/systemd/system/multi-user.target.wants/image-cri-shim.service → /etc/systemd/system/image-cri-shim.service.
+192.168.4.114:22	 INFO [2026-03-03 02:54:52] >> containerd is running 
+192.168.4.114:22	 INFO [2026-03-03 02:54:52] >> init containerd success 
+192.168.4.114:22	Created symlink /etc/systemd/system/multi-user.target.wants/image-cri-shim.service → /etc/systemd/system/image-cri-shim.service.
+192.168.4.113:22	 INFO [2026-03-03 02:54:52] >> containerd is running 
+192.168.4.113:22	 INFO [2026-03-03 02:54:52] >> init containerd success 
+192.168.4.113:22	Created symlink /etc/systemd/system/multi-user.target.wants/image-cri-shim.service → /etc/systemd/system/image-cri-shim.service.
+192.168.4.117:22	 INFO [2026-03-03 02:54:52] >> Health check image-cri-shim! 
+192.168.4.117:22	 INFO [2026-03-03 02:54:53] >> image-cri-shim is running 
+192.168.4.115:22	 INFO [2026-03-03 02:54:53] >> Health check image-cri-shim! 
+192.168.4.117:22	 INFO [2026-03-03 02:54:53] >> init shim success 
+192.168.4.117:22	127.0.0.1 localhost
+192.168.4.117:22	::1 localhost ip6-localhost ip6-loopback
+192.168.4.115:22	 INFO [2026-03-03 02:54:53] >> image-cri-shim is running 
+192.168.4.115:22	 INFO [2026-03-03 02:54:53] >> init shim success 
+192.168.4.115:22	127.0.0.1 localhost
+192.168.4.115:22	::1 localhost ip6-localhost ip6-loopback
+192.168.4.112:22	 INFO [2026-03-03 02:54:53] >> containerd is running 
+192.168.4.112:22	 INFO [2026-03-03 02:54:53] >> init containerd success 
+192.168.4.112:22	Created symlink /etc/systemd/system/multi-user.target.wants/image-cri-shim.service → /etc/systemd/system/image-cri-shim.service.
+192.168.4.116:22	 INFO [2026-03-03 02:54:53] >> Health check image-cri-shim! 
+192.168.4.116:22	 INFO [2026-03-03 02:54:53] >> image-cri-shim is running 
+192.168.4.116:22	 INFO [2026-03-03 02:54:53] >> init shim success 
+192.168.4.116:22	127.0.0.1 localhost
+192.168.4.116:22	::1 localhost ip6-localhost ip6-loopback
+192.168.4.115:22	Firewall stopped and disabled on system startup
+192.168.4.117:22	Firewall stopped and disabled on system startup
+192.168.4.115:22	* Applying /usr/lib/sysctl.d/10-apparmor.conf ...
+192.168.4.115:22	* Applying /etc/sysctl.d/10-bufferbloat.conf ...
+192.168.4.115:22	* Applying /etc/sysctl.d/10-console-messages.conf ...
+192.168.4.115:22	* Applying /etc/sysctl.d/10-ipv6-privacy.conf ...
+192.168.4.115:22	* Applying /etc/sysctl.d/10-kernel-hardening.conf ...
+192.168.4.115:22	* Applying /etc/sysctl.d/10-magic-sysrq.conf ...
+192.168.4.115:22	* Applying /etc/sysctl.d/10-map-count.conf ...
+192.168.4.115:22	* Applying /etc/sysctl.d/10-network-security.conf ...
+192.168.4.115:22	* Applying /etc/sysctl.d/10-ptrace.conf ...
+192.168.4.115:22	* Applying /etc/sysctl.d/10-zeropage.conf ...
+192.168.4.115:22	* Applying /usr/lib/sysctl.d/50-pid-max.conf ...
+192.168.4.115:22	* Applying /etc/sysctl.d/99-cloudimg-ipv6.conf ...
+192.168.4.115:22	* Applying /usr/lib/sysctl.d/99-protect-links.conf ...
+192.168.4.115:22	* Applying /etc/sysctl.d/99-sysctl.conf ...
+192.168.4.115:22	* Applying /etc/sysctl.d/k8s.conf ...
+192.168.4.115:22	* Applying /etc/sysctl.conf ...
+192.168.4.115:22	kernel.apparmor_restrict_unprivileged_userns = 1
+192.168.4.115:22	net.core.default_qdisc = fq_codel
+192.168.4.115:22	kernel.printk = 4 4 1 7
+192.168.4.115:22	net.ipv6.conf.all.use_tempaddr = 2
+192.168.4.115:22	net.ipv6.conf.default.use_tempaddr = 2
+192.168.4.115:22	kernel.kptr_restrict = 1
+192.168.4.115:22	kernel.sysrq = 176
+192.168.4.115:22	vm.max_map_count = 1048576
+192.168.4.115:22	net.ipv4.conf.default.rp_filter = 2
+192.168.4.115:22	net.ipv4.conf.all.rp_filter = 2
+192.168.4.115:22	kernel.yama.ptrace_scope = 1
+192.168.4.115:22	vm.mmap_min_addr = 65536
+192.168.4.115:22	kernel.pid_max = 4194304
+192.168.4.115:22	net.ipv6.conf.all.use_tempaddr = 0
+192.168.4.115:22	net.ipv6.conf.default.use_tempaddr = 0
+192.168.4.115:22	fs.protected_fifos = 1
+192.168.4.115:22	fs.protected_hardlinks = 1
+192.168.4.115:22	fs.protected_regular = 2
+192.168.4.115:22	fs.protected_symlinks = 1
+192.168.4.115:22	net.ipv4.conf.default.rp_filter = 1
+192.168.4.115:22	net.ipv4.conf.all.rp_filter = 1
+192.168.4.115:22	net.ipv4.ip_forward = 1
+192.168.4.115:22	net.bridge.bridge-nf-call-arptables = 1
+192.168.4.115:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.115:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.115:22	net.ipv4.ip_local_reserved_ports = 30000-32767
+192.168.4.115:22	net.core.netdev_max_backlog = 65535
+192.168.4.115:22	net.core.rmem_max = 33554432
+192.168.4.115:22	net.core.wmem_max = 33554432
+192.168.4.115:22	net.core.somaxconn = 32768
+192.168.4.115:22	net.ipv4.tcp_max_syn_backlog = 1048576
+192.168.4.115:22	net.ipv4.neigh.default.gc_thresh1 = 512
+192.168.4.115:22	net.ipv4.neigh.default.gc_thresh2 = 2048
+192.168.4.115:22	net.ipv4.neigh.default.gc_thresh3 = 4096
+192.168.4.115:22	net.ipv4.tcp_retries2 = 15
+192.168.4.115:22	net.ipv4.tcp_max_tw_buckets = 1048576
+192.168.4.115:22	net.ipv4.tcp_max_orphans = 65535
+192.168.4.115:22	net.ipv4.tcp_keepalive_time = 600
+192.168.4.115:22	net.ipv4.tcp_keepalive_intvl = 30
+192.168.4.115:22	net.ipv4.tcp_keepalive_probes = 10
+192.168.4.115:22	net.ipv4.udp_rmem_min = 131072
+192.168.4.115:22	net.ipv4.udp_wmem_min = 131072
+192.168.4.115:22	net.ipv4.conf.all.arp_accept = 1
+192.168.4.115:22	net.ipv4.conf.default.arp_accept = 1
+192.168.4.115:22	net.ipv4.conf.all.arp_ignore = 1
+192.168.4.115:22	net.ipv4.conf.default.arp_ignore = 1
+192.168.4.115:22	vm.max_map_count = 262144
+192.168.4.115:22	vm.swappiness = 0
+192.168.4.115:22	vm.overcommit_memory = 0
+192.168.4.115:22	fs.inotify.max_user_instances = 524288
+192.168.4.115:22	fs.inotify.max_user_watches = 524288
+192.168.4.115:22	fs.pipe-max-size = 4194304
+192.168.4.115:22	fs.aio-max-nr = 262144
+192.168.4.115:22	kernel.pid_max = 65535
+192.168.4.115:22	kernel.watchdog_thresh = 5
+192.168.4.115:22	kernel.hung_task_timeout_secs = 5
+192.168.4.115:22	net.ipv6.conf.all.disable_ipv6 = 0
+192.168.4.115:22	net.ipv6.conf.default.disable_ipv6 = 0
+192.168.4.115:22	net.ipv6.conf.lo.disable_ipv6 = 0
+192.168.4.115:22	net.ipv6.conf.all.forwarding = 1
+192.168.4.115:22	fs.file-max = 1048576 # sealos
+192.168.4.115:22	net.bridge.bridge-nf-call-ip6tables = 1 # sealos
+192.168.4.115:22	net.bridge.bridge-nf-call-iptables = 1 # sealos
+192.168.4.115:22	net.core.somaxconn = 65535 # sealos
+192.168.4.115:22	net.ipv4.conf.all.rp_filter = 0 # sealos
+192.168.4.115:22	net.ipv4.ip_forward = 1 # sealos
+192.168.4.115:22	net.ipv4.ip_local_port_range = 1024 65535 # sealos
+192.168.4.115:22	net.ipv4.tcp_keepalive_intvl = 30 # sealos
+192.168.4.115:22	net.ipv4.tcp_keepalive_time = 600 # sealos
+192.168.4.115:22	net.ipv4.vs.conn_reuse_mode = 0 # sealos
+192.168.4.115:22	net.ipv4.vs.conntrack = 1 # sealos
+192.168.4.115:22	net.ipv6.conf.all.forwarding = 1 # sealos
+192.168.4.115:22	vm.max_map_count = 2147483642 # sealos
+192.168.4.115:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.115:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.115:22	net.ipv4.ip_forward = 1
+192.168.4.115:22	net.ipv4.conf.default.rp_filter = 1
+192.168.4.115:22	net.ipv4.conf.all.rp_filter = 1
+192.168.4.115:22	net.ipv4.ip_forward = 1
+192.168.4.115:22	net.bridge.bridge-nf-call-arptables = 1
+192.168.4.115:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.115:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.115:22	net.ipv4.ip_local_reserved_ports = 30000-32767
+192.168.4.115:22	net.core.netdev_max_backlog = 65535
+192.168.4.115:22	net.core.rmem_max = 33554432
+192.168.4.115:22	net.core.wmem_max = 33554432
+192.168.4.115:22	net.core.somaxconn = 32768
+192.168.4.115:22	net.ipv4.tcp_max_syn_backlog = 1048576
+192.168.4.115:22	net.ipv4.neigh.default.gc_thresh1 = 512
+192.168.4.115:22	net.ipv4.neigh.default.gc_thresh2 = 2048
+192.168.4.115:22	net.ipv4.neigh.default.gc_thresh3 = 4096
+192.168.4.115:22	net.ipv4.tcp_retries2 = 15
+192.168.4.115:22	net.ipv4.tcp_max_tw_buckets = 1048576
+192.168.4.115:22	net.ipv4.tcp_max_orphans = 65535
+192.168.4.115:22	net.ipv4.tcp_keepalive_time = 600
+192.168.4.115:22	net.ipv4.tcp_keepalive_intvl = 30
+192.168.4.115:22	net.ipv4.tcp_keepalive_probes = 10
+192.168.4.115:22	net.ipv4.udp_rmem_min = 131072
+192.168.4.115:22	net.ipv4.udp_wmem_min = 131072
+192.168.4.115:22	net.ipv4.conf.all.arp_accept = 1
+192.168.4.115:22	net.ipv4.conf.default.arp_accept = 1
+192.168.4.115:22	net.ipv4.conf.all.arp_ignore = 1
+192.168.4.115:22	net.ipv4.conf.default.arp_ignore = 1
+192.168.4.115:22	vm.max_map_count = 262144
+192.168.4.115:22	vm.swappiness = 0
+192.168.4.115:22	vm.overcommit_memory = 0
+192.168.4.115:22	fs.inotify.max_user_instances = 524288
+192.168.4.115:22	fs.inotify.max_user_watches = 524288
+192.168.4.115:22	fs.pipe-max-size = 4194304
+192.168.4.115:22	fs.aio-max-nr = 262144
+192.168.4.115:22	kernel.pid_max = 65535
+192.168.4.115:22	kernel.watchdog_thresh = 5
+192.168.4.115:22	kernel.hung_task_timeout_secs = 5
+192.168.4.115:22	net.ipv6.conf.all.disable_ipv6 = 0
+192.168.4.115:22	net.ipv6.conf.default.disable_ipv6 = 0
+192.168.4.115:22	net.ipv6.conf.lo.disable_ipv6 = 0
+192.168.4.115:22	net.ipv6.conf.all.forwarding = 1
+192.168.4.115:22	fs.file-max = 1048576 # sealos
+192.168.4.115:22	net.bridge.bridge-nf-call-ip6tables = 1 # sealos
+192.168.4.115:22	net.bridge.bridge-nf-call-iptables = 1 # sealos
+192.168.4.115:22	net.core.somaxconn = 65535 # sealos
+192.168.4.115:22	net.ipv4.conf.all.rp_filter = 0 # sealos
+192.168.4.115:22	net.ipv4.ip_forward = 1 # sealos
+192.168.4.115:22	net.ipv4.ip_local_port_range = 1024 65535 # sealos
+192.168.4.115:22	net.ipv4.tcp_keepalive_intvl = 30 # sealos
+192.168.4.115:22	net.ipv4.tcp_keepalive_time = 600 # sealos
+192.168.4.115:22	net.ipv4.vs.conn_reuse_mode = 0 # sealos
+192.168.4.115:22	net.ipv4.vs.conntrack = 1 # sealos
+192.168.4.115:22	net.ipv6.conf.all.forwarding = 1 # sealos
+192.168.4.115:22	vm.max_map_count = 2147483642 # sealos
+192.168.4.117:22	* Applying /usr/lib/sysctl.d/10-apparmor.conf ...
+192.168.4.117:22	* Applying /etc/sysctl.d/10-bufferbloat.conf ...
+192.168.4.117:22	* Applying /etc/sysctl.d/10-console-messages.conf ...
+192.168.4.117:22	* Applying /etc/sysctl.d/10-ipv6-privacy.conf ...
+192.168.4.117:22	* Applying /etc/sysctl.d/10-kernel-hardening.conf ...
+192.168.4.117:22	* Applying /etc/sysctl.d/10-magic-sysrq.conf ...
+192.168.4.117:22	* Applying /etc/sysctl.d/10-map-count.conf ...
+192.168.4.117:22	* Applying /etc/sysctl.d/10-network-security.conf ...
+192.168.4.117:22	* Applying /etc/sysctl.d/10-ptrace.conf ...
+192.168.4.117:22	* Applying /etc/sysctl.d/10-zeropage.conf ...
+192.168.4.117:22	* Applying /usr/lib/sysctl.d/50-pid-max.conf ...
+192.168.4.117:22	* Applying /etc/sysctl.d/99-cloudimg-ipv6.conf ...
+192.168.4.117:22	* Applying /usr/lib/sysctl.d/99-protect-links.conf ...
+192.168.4.117:22	* Applying /etc/sysctl.d/99-sysctl.conf ...
+192.168.4.117:22	* Applying /etc/sysctl.d/k8s.conf ...
+192.168.4.117:22	* Applying /etc/sysctl.conf ...
+192.168.4.117:22	kernel.apparmor_restrict_unprivileged_userns = 1
+192.168.4.117:22	net.core.default_qdisc = fq_codel
+192.168.4.117:22	kernel.printk = 4 4 1 7
+192.168.4.117:22	net.ipv6.conf.all.use_tempaddr = 2
+192.168.4.117:22	net.ipv6.conf.default.use_tempaddr = 2
+192.168.4.117:22	kernel.kptr_restrict = 1
+192.168.4.117:22	kernel.sysrq = 176
+192.168.4.117:22	vm.max_map_count = 1048576
+192.168.4.117:22	net.ipv4.conf.default.rp_filter = 2
+192.168.4.117:22	net.ipv4.conf.all.rp_filter = 2
+192.168.4.117:22	kernel.yama.ptrace_scope = 1
+192.168.4.117:22	vm.mmap_min_addr = 65536
+192.168.4.117:22	kernel.pid_max = 4194304
+192.168.4.117:22	net.ipv6.conf.all.use_tempaddr = 0
+192.168.4.117:22	net.ipv6.conf.default.use_tempaddr = 0
+192.168.4.117:22	fs.protected_fifos = 1
+192.168.4.117:22	fs.protected_hardlinks = 1
+192.168.4.117:22	fs.protected_regular = 2
+192.168.4.117:22	fs.protected_symlinks = 1
+192.168.4.117:22	net.ipv4.conf.default.rp_filter = 1
+192.168.4.117:22	net.ipv4.conf.all.rp_filter = 1
+192.168.4.117:22	net.ipv4.ip_forward = 1
+192.168.4.117:22	net.bridge.bridge-nf-call-arptables = 1
+192.168.4.117:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.117:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.117:22	net.ipv4.ip_local_reserved_ports = 30000-32767
+192.168.4.117:22	net.core.netdev_max_backlog = 65535
+192.168.4.117:22	net.core.rmem_max = 33554432
+192.168.4.117:22	net.core.wmem_max = 33554432
+192.168.4.117:22	net.core.somaxconn = 32768
+192.168.4.117:22	net.ipv4.tcp_max_syn_backlog = 1048576
+192.168.4.117:22	net.ipv4.neigh.default.gc_thresh1 = 512
+192.168.4.117:22	net.ipv4.neigh.default.gc_thresh2 = 2048
+192.168.4.117:22	net.ipv4.neigh.default.gc_thresh3 = 4096
+192.168.4.117:22	net.ipv4.tcp_retries2 = 15
+192.168.4.117:22	net.ipv4.tcp_max_tw_buckets = 1048576
+192.168.4.117:22	net.ipv4.tcp_max_orphans = 65535
+192.168.4.117:22	net.ipv4.tcp_keepalive_time = 600
+192.168.4.117:22	net.ipv4.tcp_keepalive_intvl = 30
+192.168.4.117:22	net.ipv4.tcp_keepalive_probes = 10
+192.168.4.117:22	net.ipv4.udp_rmem_min = 131072
+192.168.4.117:22	net.ipv4.udp_wmem_min = 131072
+192.168.4.117:22	net.ipv4.conf.all.arp_accept = 1
+192.168.4.117:22	net.ipv4.conf.default.arp_accept = 1
+192.168.4.117:22	net.ipv4.conf.all.arp_ignore = 1
+192.168.4.117:22	net.ipv4.conf.default.arp_ignore = 1
+192.168.4.117:22	vm.max_map_count = 262144
+192.168.4.117:22	vm.swappiness = 0
+192.168.4.117:22	vm.overcommit_memory = 0
+192.168.4.117:22	fs.inotify.max_user_instances = 524288
+192.168.4.117:22	fs.inotify.max_user_watches = 524288
+192.168.4.117:22	fs.pipe-max-size = 4194304
+192.168.4.117:22	fs.aio-max-nr = 262144
+192.168.4.117:22	kernel.pid_max = 65535
+192.168.4.117:22	kernel.watchdog_thresh = 5
+192.168.4.117:22	kernel.hung_task_timeout_secs = 5
+192.168.4.117:22	net.ipv6.conf.all.disable_ipv6 = 0
+192.168.4.117:22	net.ipv6.conf.default.disable_ipv6 = 0
+192.168.4.117:22	net.ipv6.conf.lo.disable_ipv6 = 0
+192.168.4.117:22	net.ipv6.conf.all.forwarding = 1
+192.168.4.117:22	fs.file-max = 1048576 # sealos
+192.168.4.117:22	net.bridge.bridge-nf-call-ip6tables = 1 # sealos
+192.168.4.117:22	net.bridge.bridge-nf-call-iptables = 1 # sealos
+192.168.4.117:22	net.core.somaxconn = 65535 # sealos
+192.168.4.117:22	net.ipv4.conf.all.rp_filter = 0 # sealos
+192.168.4.117:22	net.ipv4.ip_forward = 1 # sealos
+192.168.4.117:22	net.ipv4.ip_local_port_range = 1024 65535 # sealos
+192.168.4.117:22	net.ipv4.tcp_keepalive_intvl = 30 # sealos
+192.168.4.117:22	net.ipv4.tcp_keepalive_time = 600 # sealos
+192.168.4.117:22	net.ipv4.vs.conn_reuse_mode = 0 # sealos
+192.168.4.117:22	net.ipv4.vs.conntrack = 1 # sealos
+192.168.4.117:22	net.ipv6.conf.all.forwarding = 1 # sealos
+192.168.4.117:22	vm.max_map_count = 2147483642 # sealos
+192.168.4.117:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.117:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.117:22	net.ipv4.ip_forward = 1
+192.168.4.117:22	net.ipv4.conf.default.rp_filter = 1
+192.168.4.117:22	net.ipv4.conf.all.rp_filter = 1
+192.168.4.117:22	net.ipv4.ip_forward = 1
+192.168.4.117:22	net.bridge.bridge-nf-call-arptables = 1
+192.168.4.117:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.117:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.117:22	net.ipv4.ip_local_reserved_ports = 30000-32767
+192.168.4.117:22	net.core.netdev_max_backlog = 65535
+192.168.4.117:22	net.core.rmem_max = 33554432
+192.168.4.117:22	net.core.wmem_max = 33554432
+192.168.4.117:22	net.core.somaxconn = 32768
+192.168.4.117:22	net.ipv4.tcp_max_syn_backlog = 1048576
+192.168.4.117:22	net.ipv4.neigh.default.gc_thresh1 = 512
+192.168.4.117:22	net.ipv4.neigh.default.gc_thresh2 = 2048
+192.168.4.117:22	net.ipv4.neigh.default.gc_thresh3 = 4096
+192.168.4.117:22	net.ipv4.tcp_retries2 = 15
+192.168.4.117:22	net.ipv4.tcp_max_tw_buckets = 1048576
+192.168.4.117:22	net.ipv4.tcp_max_orphans = 65535
+192.168.4.117:22	net.ipv4.tcp_keepalive_time = 600
+192.168.4.117:22	net.ipv4.tcp_keepalive_intvl = 30
+192.168.4.117:22	net.ipv4.tcp_keepalive_probes = 10
+192.168.4.117:22	net.ipv4.udp_rmem_min = 131072
+192.168.4.117:22	net.ipv4.udp_wmem_min = 131072
+192.168.4.117:22	net.ipv4.conf.all.arp_accept = 1
+192.168.4.117:22	net.ipv4.conf.default.arp_accept = 1
+192.168.4.114:22	 INFO [2026-03-03 02:54:53] >> Health check image-cri-shim! 
+192.168.4.117:22	net.ipv4.conf.all.arp_ignore = 1
+192.168.4.117:22	net.ipv4.conf.default.arp_ignore = 1
+192.168.4.117:22	vm.max_map_count = 262144
+192.168.4.117:22	vm.swappiness = 0
+192.168.4.117:22	vm.overcommit_memory = 0
+192.168.4.117:22	fs.inotify.max_user_instances = 524288
+192.168.4.117:22	fs.inotify.max_user_watches = 524288
+192.168.4.117:22	fs.pipe-max-size = 4194304
+192.168.4.117:22	fs.aio-max-nr = 262144
+192.168.4.117:22	kernel.pid_max = 65535
+192.168.4.117:22	kernel.watchdog_thresh = 5
+192.168.4.117:22	kernel.hung_task_timeout_secs = 5
+192.168.4.117:22	net.ipv6.conf.all.disable_ipv6 = 0
+192.168.4.117:22	net.ipv6.conf.default.disable_ipv6 = 0
+192.168.4.117:22	net.ipv6.conf.lo.disable_ipv6 = 0
+192.168.4.117:22	net.ipv6.conf.all.forwarding = 1
+192.168.4.117:22	fs.file-max = 1048576 # sealos
+192.168.4.117:22	net.bridge.bridge-nf-call-ip6tables = 1 # sealos
+192.168.4.117:22	net.bridge.bridge-nf-call-iptables = 1 # sealos
+192.168.4.117:22	net.core.somaxconn = 65535 # sealos
+192.168.4.117:22	net.ipv4.conf.all.rp_filter = 0 # sealos
+192.168.4.117:22	net.ipv4.ip_forward = 1 # sealos
+192.168.4.117:22	net.ipv4.ip_local_port_range = 1024 65535 # sealos
+192.168.4.117:22	net.ipv4.tcp_keepalive_intvl = 30 # sealos
+192.168.4.117:22	net.ipv4.tcp_keepalive_time = 600 # sealos
+192.168.4.117:22	net.ipv4.vs.conn_reuse_mode = 0 # sealos
+192.168.4.117:22	net.ipv4.vs.conntrack = 1 # sealos
+192.168.4.117:22	net.ipv6.conf.all.forwarding = 1 # sealos
+192.168.4.117:22	vm.max_map_count = 2147483642 # sealos
+192.168.4.113:22	 INFO [2026-03-03 02:54:54] >> Health check image-cri-shim! 
+192.168.4.113:22	 INFO [2026-03-03 02:54:54] >> image-cri-shim is running 
+192.168.4.113:22	 INFO [2026-03-03 02:54:54] >> init shim success 
+192.168.4.113:22	127.0.0.1 localhost
+192.168.4.113:22	::1 localhost ip6-localhost ip6-loopback
+192.168.4.112:22	 INFO [2026-03-03 02:54:54] >> Health check image-cri-shim! 
+192.168.4.117:22	 INFO [2026-03-03 02:54:54] >> pull pause image sealos.hub:5000/pause:3.9 
+192.168.4.115:22	 INFO [2026-03-03 02:54:54] >> pull pause image sealos.hub:5000/pause:3.9 
+192.168.4.116:22	Firewall stopped and disabled on system startup
+192.168.4.116:22	* Applying /usr/lib/sysctl.d/10-apparmor.conf ...
+192.168.4.114:22	 INFO [2026-03-03 02:54:54] >> image-cri-shim is running 
+192.168.4.114:22	 INFO [2026-03-03 02:54:54] >> init shim success 
+192.168.4.116:22	* Applying /etc/sysctl.d/10-bufferbloat.conf ...
+192.168.4.114:22	127.0.0.1 localhost
+192.168.4.114:22	::1 localhost ip6-localhost ip6-loopback
+192.168.4.116:22	* Applying /etc/sysctl.d/10-console-messages.conf ...
+192.168.4.116:22	* Applying /etc/sysctl.d/10-ipv6-privacy.conf ...
+192.168.4.116:22	* Applying /etc/sysctl.d/10-kernel-hardening.conf ...
+192.168.4.116:22	* Applying /etc/sysctl.d/10-magic-sysrq.conf ...
+192.168.4.116:22	* Applying /etc/sysctl.d/10-map-count.conf ...
+192.168.4.116:22	* Applying /etc/sysctl.d/10-network-security.conf ...
+192.168.4.116:22	* Applying /etc/sysctl.d/10-ptrace.conf ...
+192.168.4.116:22	* Applying /etc/sysctl.d/10-zeropage.conf ...
+192.168.4.116:22	* Applying /usr/lib/sysctl.d/50-pid-max.conf ...
+192.168.4.116:22	* Applying /etc/sysctl.d/99-cloudimg-ipv6.conf ...
+192.168.4.116:22	* Applying /usr/lib/sysctl.d/99-protect-links.conf ...
+192.168.4.116:22	* Applying /etc/sysctl.d/99-sysctl.conf ...
+192.168.4.116:22	* Applying /etc/sysctl.d/k8s.conf ...
+192.168.4.116:22	* Applying /etc/sysctl.conf ...
+192.168.4.116:22	kernel.apparmor_restrict_unprivileged_userns = 1
+192.168.4.116:22	net.core.default_qdisc = fq_codel
+192.168.4.116:22	kernel.printk = 4 4 1 7
+192.168.4.116:22	net.ipv6.conf.all.use_tempaddr = 2
+192.168.4.116:22	net.ipv6.conf.default.use_tempaddr = 2
+192.168.4.116:22	kernel.kptr_restrict = 1
+192.168.4.116:22	kernel.sysrq = 176
+192.168.4.116:22	vm.max_map_count = 1048576
+192.168.4.116:22	net.ipv4.conf.default.rp_filter = 2
+192.168.4.116:22	net.ipv4.conf.all.rp_filter = 2
+192.168.4.116:22	kernel.yama.ptrace_scope = 1
+192.168.4.116:22	vm.mmap_min_addr = 65536
+192.168.4.116:22	kernel.pid_max = 4194304
+192.168.4.116:22	net.ipv6.conf.all.use_tempaddr = 0
+192.168.4.116:22	net.ipv6.conf.default.use_tempaddr = 0
+192.168.4.116:22	fs.protected_fifos = 1
+192.168.4.116:22	fs.protected_hardlinks = 1
+192.168.4.116:22	fs.protected_regular = 2
+192.168.4.116:22	fs.protected_symlinks = 1
+192.168.4.116:22	net.ipv4.conf.default.rp_filter = 1
+192.168.4.116:22	net.ipv4.conf.all.rp_filter = 1
+192.168.4.116:22	net.ipv4.ip_forward = 1
+192.168.4.116:22	net.bridge.bridge-nf-call-arptables = 1
+192.168.4.116:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.116:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.116:22	net.ipv4.ip_local_reserved_ports = 30000-32767
+192.168.4.116:22	net.core.netdev_max_backlog = 65535
+192.168.4.116:22	net.core.rmem_max = 33554432
+192.168.4.116:22	net.core.wmem_max = 33554432
+192.168.4.116:22	net.core.somaxconn = 32768
+192.168.4.116:22	net.ipv4.tcp_max_syn_backlog = 1048576
+192.168.4.116:22	net.ipv4.neigh.default.gc_thresh1 = 512
+192.168.4.116:22	net.ipv4.neigh.default.gc_thresh2 = 2048
+192.168.4.116:22	net.ipv4.neigh.default.gc_thresh3 = 4096
+192.168.4.116:22	net.ipv4.tcp_retries2 = 15
+192.168.4.116:22	net.ipv4.tcp_max_tw_buckets = 1048576
+192.168.4.116:22	net.ipv4.tcp_max_orphans = 65535
+192.168.4.116:22	net.ipv4.tcp_keepalive_time = 600
+192.168.4.116:22	net.ipv4.tcp_keepalive_intvl = 30
+192.168.4.116:22	net.ipv4.tcp_keepalive_probes = 10
+192.168.4.116:22	net.ipv4.udp_rmem_min = 131072
+192.168.4.116:22	net.ipv4.udp_wmem_min = 131072
+192.168.4.116:22	net.ipv4.conf.all.arp_accept = 1
+192.168.4.116:22	net.ipv4.conf.default.arp_accept = 1
+192.168.4.116:22	net.ipv4.conf.all.arp_ignore = 1
+192.168.4.116:22	net.ipv4.conf.default.arp_ignore = 1
+192.168.4.116:22	vm.max_map_count = 262144
+192.168.4.116:22	vm.swappiness = 0
+192.168.4.116:22	vm.overcommit_memory = 0
+192.168.4.116:22	fs.inotify.max_user_instances = 524288
+192.168.4.116:22	fs.inotify.max_user_watches = 524288
+192.168.4.116:22	fs.pipe-max-size = 4194304
+192.168.4.116:22	fs.aio-max-nr = 262144
+192.168.4.116:22	kernel.pid_max = 65535
+192.168.4.116:22	kernel.watchdog_thresh = 5
+192.168.4.116:22	kernel.hung_task_timeout_secs = 5
+192.168.4.116:22	net.ipv6.conf.all.disable_ipv6 = 0
+192.168.4.116:22	net.ipv6.conf.default.disable_ipv6 = 0
+192.168.4.116:22	net.ipv6.conf.lo.disable_ipv6 = 0
+192.168.4.116:22	net.ipv6.conf.all.forwarding = 1
+192.168.4.116:22	fs.file-max = 1048576 # sealos
+192.168.4.116:22	net.bridge.bridge-nf-call-ip6tables = 1 # sealos
+192.168.4.116:22	net.bridge.bridge-nf-call-iptables = 1 # sealos
+192.168.4.116:22	net.core.somaxconn = 65535 # sealos
+192.168.4.116:22	net.ipv4.conf.all.rp_filter = 0 # sealos
+192.168.4.116:22	net.ipv4.ip_forward = 1 # sealos
+192.168.4.116:22	net.ipv4.ip_local_port_range = 1024 65535 # sealos
+192.168.4.116:22	net.ipv4.tcp_keepalive_intvl = 30 # sealos
+192.168.4.116:22	net.ipv4.tcp_keepalive_time = 600 # sealos
+192.168.4.116:22	net.ipv4.vs.conn_reuse_mode = 0 # sealos
+192.168.4.116:22	net.ipv4.vs.conntrack = 1 # sealos
+192.168.4.116:22	net.ipv6.conf.all.forwarding = 1 # sealos
+192.168.4.116:22	vm.max_map_count = 2147483642 # sealos
+192.168.4.116:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.116:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.116:22	net.ipv4.ip_forward = 1
+192.168.4.116:22	net.ipv4.conf.default.rp_filter = 1
+192.168.4.116:22	net.ipv4.conf.all.rp_filter = 1
+192.168.4.116:22	net.ipv4.ip_forward = 1
+192.168.4.116:22	net.bridge.bridge-nf-call-arptables = 1
+192.168.4.116:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.116:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.116:22	net.ipv4.ip_local_reserved_ports = 30000-32767
+192.168.4.116:22	net.core.netdev_max_backlog = 65535
+192.168.4.116:22	net.core.rmem_max = 33554432
+192.168.4.116:22	net.core.wmem_max = 33554432
+192.168.4.116:22	net.core.somaxconn = 32768
+192.168.4.116:22	net.ipv4.tcp_max_syn_backlog = 1048576
+192.168.4.116:22	net.ipv4.neigh.default.gc_thresh1 = 512
+192.168.4.116:22	net.ipv4.neigh.default.gc_thresh2 = 2048
+192.168.4.116:22	net.ipv4.neigh.default.gc_thresh3 = 4096
+192.168.4.116:22	net.ipv4.tcp_retries2 = 15
+192.168.4.116:22	net.ipv4.tcp_max_tw_buckets = 1048576
+192.168.4.116:22	net.ipv4.tcp_max_orphans = 65535
+192.168.4.116:22	net.ipv4.tcp_keepalive_time = 600
+192.168.4.116:22	net.ipv4.tcp_keepalive_intvl = 30
+192.168.4.116:22	net.ipv4.tcp_keepalive_probes = 10
+192.168.4.116:22	net.ipv4.udp_rmem_min = 131072
+192.168.4.116:22	net.ipv4.udp_wmem_min = 131072
+192.168.4.116:22	net.ipv4.conf.all.arp_accept = 1
+192.168.4.116:22	net.ipv4.conf.default.arp_accept = 1
+192.168.4.116:22	net.ipv4.conf.all.arp_ignore = 1
+192.168.4.116:22	net.ipv4.conf.default.arp_ignore = 1
+192.168.4.116:22	vm.max_map_count = 262144
+192.168.4.116:22	vm.swappiness = 0
+192.168.4.116:22	vm.overcommit_memory = 0
+192.168.4.116:22	fs.inotify.max_user_instances = 524288
+192.168.4.116:22	fs.inotify.max_user_watches = 524288
+192.168.4.116:22	fs.pipe-max-size = 4194304
+192.168.4.116:22	fs.aio-max-nr = 262144
+192.168.4.116:22	kernel.pid_max = 65535
+192.168.4.116:22	kernel.watchdog_thresh = 5
+192.168.4.116:22	kernel.hung_task_timeout_secs = 5
+192.168.4.116:22	net.ipv6.conf.all.disable_ipv6 = 0
+192.168.4.116:22	net.ipv6.conf.default.disable_ipv6 = 0
+192.168.4.116:22	net.ipv6.conf.lo.disable_ipv6 = 0
+192.168.4.116:22	net.ipv6.conf.all.forwarding = 1
+192.168.4.116:22	fs.file-max = 1048576 # sealos
+192.168.4.116:22	net.bridge.bridge-nf-call-ip6tables = 1 # sealos
+192.168.4.116:22	net.bridge.bridge-nf-call-iptables = 1 # sealos
+192.168.4.116:22	net.core.somaxconn = 65535 # sealos
+192.168.4.116:22	net.ipv4.conf.all.rp_filter = 0 # sealos
+192.168.4.116:22	net.ipv4.ip_forward = 1 # sealos
+192.168.4.116:22	net.ipv4.ip_local_port_range = 1024 65535 # sealos
+192.168.4.116:22	net.ipv4.tcp_keepalive_intvl = 30 # sealos
+192.168.4.116:22	net.ipv4.tcp_keepalive_time = 600 # sealos
+192.168.4.116:22	net.ipv4.vs.conn_reuse_mode = 0 # sealos
+192.168.4.116:22	net.ipv4.vs.conntrack = 1 # sealos
+192.168.4.116:22	net.ipv6.conf.all.forwarding = 1 # sealos
+192.168.4.116:22	vm.max_map_count = 2147483642 # sealos
+192.168.4.116:22	 INFO [2026-03-03 02:54:55] >> pull pause image sealos.hub:5000/pause:3.9 
+192.168.4.113:22	Firewall stopped and disabled on system startup
+192.168.4.114:22	Firewall stopped and disabled on system startup
+192.168.4.113:22	* Applying /usr/lib/sysctl.d/10-apparmor.conf ...
+192.168.4.113:22	* Applying /etc/sysctl.d/10-bufferbloat.conf ...
+192.168.4.114:22	* Applying /usr/lib/sysctl.d/10-apparmor.conf ...
+192.168.4.114:22	* Applying /etc/sysctl.d/10-bufferbloat.conf ...
+192.168.4.113:22	* Applying /etc/sysctl.d/10-console-messages.conf ...
+192.168.4.113:22	* Applying /etc/sysctl.d/10-ipv6-privacy.conf ...
+192.168.4.113:22	* Applying /etc/sysctl.d/10-kernel-hardening.conf ...
+192.168.4.113:22	* Applying /etc/sysctl.d/10-magic-sysrq.conf ...
+192.168.4.113:22	* Applying /etc/sysctl.d/10-map-count.conf ...
+192.168.4.113:22	* Applying /etc/sysctl.d/10-network-security.conf ...
+192.168.4.113:22	* Applying /etc/sysctl.d/10-ptrace.conf ...
+192.168.4.113:22	* Applying /etc/sysctl.d/10-zeropage.conf ...
+192.168.4.113:22	* Applying /usr/lib/sysctl.d/50-pid-max.conf ...
+192.168.4.113:22	* Applying /etc/sysctl.d/99-cloudimg-ipv6.conf ...
+192.168.4.113:22	* Applying /usr/lib/sysctl.d/99-protect-links.conf ...
+192.168.4.113:22	* Applying /etc/sysctl.d/99-sysctl.conf ...
+192.168.4.113:22	* Applying /etc/sysctl.d/k8s.conf ...
+192.168.4.113:22	* Applying /etc/sysctl.conf ...
+192.168.4.113:22	kernel.apparmor_restrict_unprivileged_userns = 1
+192.168.4.113:22	net.core.default_qdisc = fq_codel
+192.168.4.113:22	kernel.printk = 4 4 1 7
+192.168.4.113:22	net.ipv6.conf.all.use_tempaddr = 2
+192.168.4.113:22	net.ipv6.conf.default.use_tempaddr = 2
+192.168.4.113:22	kernel.kptr_restrict = 1
+192.168.4.113:22	kernel.sysrq = 176
+192.168.4.113:22	vm.max_map_count = 1048576
+192.168.4.113:22	net.ipv4.conf.default.rp_filter = 2
+192.168.4.113:22	net.ipv4.conf.all.rp_filter = 2
+192.168.4.113:22	kernel.yama.ptrace_scope = 1
+192.168.4.113:22	vm.mmap_min_addr = 65536
+192.168.4.113:22	kernel.pid_max = 4194304
+192.168.4.113:22	net.ipv6.conf.all.use_tempaddr = 0
+192.168.4.113:22	net.ipv6.conf.default.use_tempaddr = 0
+192.168.4.113:22	fs.protected_fifos = 1
+192.168.4.113:22	fs.protected_hardlinks = 1
+192.168.4.113:22	fs.protected_regular = 2
+192.168.4.113:22	fs.protected_symlinks = 1
+192.168.4.113:22	net.ipv4.conf.default.rp_filter = 1
+192.168.4.113:22	net.ipv4.conf.all.rp_filter = 1
+192.168.4.113:22	net.ipv4.ip_forward = 1
+192.168.4.113:22	net.bridge.bridge-nf-call-arptables = 1
+192.168.4.113:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.113:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.113:22	net.ipv4.ip_local_reserved_ports = 30000-32767
+192.168.4.113:22	net.core.netdev_max_backlog = 65535
+192.168.4.113:22	net.core.rmem_max = 33554432
+192.168.4.113:22	net.core.wmem_max = 33554432
+192.168.4.113:22	net.core.somaxconn = 32768
+192.168.4.113:22	net.ipv4.tcp_max_syn_backlog = 1048576
+192.168.4.113:22	net.ipv4.neigh.default.gc_thresh1 = 512
+192.168.4.113:22	net.ipv4.neigh.default.gc_thresh2 = 2048
+192.168.4.113:22	net.ipv4.neigh.default.gc_thresh3 = 4096
+192.168.4.113:22	net.ipv4.tcp_retries2 = 15
+192.168.4.113:22	net.ipv4.tcp_max_tw_buckets = 1048576
+192.168.4.113:22	net.ipv4.tcp_max_orphans = 65535
+192.168.4.113:22	net.ipv4.tcp_keepalive_time = 600
+192.168.4.113:22	net.ipv4.tcp_keepalive_intvl = 30
+192.168.4.113:22	net.ipv4.tcp_keepalive_probes = 10
+192.168.4.113:22	net.ipv4.udp_rmem_min = 131072
+192.168.4.113:22	net.ipv4.udp_wmem_min = 131072
+192.168.4.113:22	net.ipv4.conf.all.arp_accept = 1
+192.168.4.113:22	net.ipv4.conf.default.arp_accept = 1
+192.168.4.113:22	net.ipv4.conf.all.arp_ignore = 1
+192.168.4.113:22	net.ipv4.conf.default.arp_ignore = 1
+192.168.4.113:22	vm.max_map_count = 262144
+192.168.4.113:22	vm.swappiness = 0
+192.168.4.113:22	vm.overcommit_memory = 0
+192.168.4.113:22	fs.inotify.max_user_instances = 524288
+192.168.4.113:22	fs.inotify.max_user_watches = 524288
+192.168.4.113:22	fs.pipe-max-size = 4194304
+192.168.4.113:22	fs.aio-max-nr = 262144
+192.168.4.113:22	kernel.pid_max = 65535
+192.168.4.113:22	kernel.watchdog_thresh = 5
+192.168.4.113:22	kernel.hung_task_timeout_secs = 5
+192.168.4.113:22	net.ipv6.conf.all.disable_ipv6 = 0
+192.168.4.113:22	net.ipv6.conf.default.disable_ipv6 = 0
+192.168.4.113:22	net.ipv6.conf.lo.disable_ipv6 = 0
+192.168.4.113:22	net.ipv6.conf.all.forwarding = 1
+192.168.4.113:22	fs.file-max = 1048576 # sealos
+192.168.4.113:22	net.bridge.bridge-nf-call-ip6tables = 1 # sealos
+192.168.4.113:22	net.bridge.bridge-nf-call-iptables = 1 # sealos
+192.168.4.113:22	net.core.somaxconn = 65535 # sealos
+192.168.4.113:22	net.ipv4.conf.all.rp_filter = 0 # sealos
+192.168.4.113:22	net.ipv4.ip_forward = 1 # sealos
+192.168.4.113:22	net.ipv4.ip_local_port_range = 1024 65535 # sealos
+192.168.4.113:22	net.ipv4.tcp_keepalive_intvl = 30 # sealos
+192.168.4.113:22	net.ipv4.tcp_keepalive_time = 600 # sealos
+192.168.4.113:22	net.ipv4.vs.conn_reuse_mode = 0 # sealos
+192.168.4.113:22	net.ipv4.vs.conntrack = 1 # sealos
+192.168.4.113:22	net.ipv6.conf.all.forwarding = 1 # sealos
+192.168.4.113:22	vm.max_map_count = 2147483642 # sealos
+192.168.4.113:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.113:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.113:22	net.ipv4.ip_forward = 1
+192.168.4.113:22	net.ipv4.conf.default.rp_filter = 1
+192.168.4.113:22	net.ipv4.conf.all.rp_filter = 1
+192.168.4.113:22	net.ipv4.ip_forward = 1
+192.168.4.113:22	net.bridge.bridge-nf-call-arptables = 1
+192.168.4.113:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.113:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.113:22	net.ipv4.ip_local_reserved_ports = 30000-32767
+192.168.4.113:22	net.core.netdev_max_backlog = 65535
+192.168.4.113:22	net.core.rmem_max = 33554432
+192.168.4.113:22	net.core.wmem_max = 33554432
+192.168.4.113:22	net.core.somaxconn = 32768
+192.168.4.113:22	net.ipv4.tcp_max_syn_backlog = 1048576
+192.168.4.113:22	net.ipv4.neigh.default.gc_thresh1 = 512
+192.168.4.113:22	net.ipv4.neigh.default.gc_thresh2 = 2048
+192.168.4.113:22	net.ipv4.neigh.default.gc_thresh3 = 4096
+192.168.4.113:22	net.ipv4.tcp_retries2 = 15
+192.168.4.113:22	net.ipv4.tcp_max_tw_buckets = 1048576
+192.168.4.113:22	net.ipv4.tcp_max_orphans = 65535
+192.168.4.113:22	net.ipv4.tcp_keepalive_time = 600
+192.168.4.113:22	net.ipv4.tcp_keepalive_intvl = 30
+192.168.4.113:22	net.ipv4.tcp_keepalive_probes = 10
+192.168.4.113:22	net.ipv4.udp_rmem_min = 131072
+192.168.4.113:22	net.ipv4.udp_wmem_min = 131072
+192.168.4.113:22	net.ipv4.conf.all.arp_accept = 1
+192.168.4.113:22	net.ipv4.conf.default.arp_accept = 1
+192.168.4.113:22	net.ipv4.conf.all.arp_ignore = 1
+192.168.4.113:22	net.ipv4.conf.default.arp_ignore = 1
+192.168.4.113:22	vm.max_map_count = 262144
+192.168.4.113:22	vm.swappiness = 0
+192.168.4.113:22	vm.overcommit_memory = 0
+192.168.4.113:22	fs.inotify.max_user_instances = 524288
+192.168.4.113:22	fs.inotify.max_user_watches = 524288
+192.168.4.113:22	fs.pipe-max-size = 4194304
+192.168.4.113:22	fs.aio-max-nr = 262144
+192.168.4.113:22	kernel.pid_max = 65535
+192.168.4.113:22	kernel.watchdog_thresh = 5
+192.168.4.113:22	kernel.hung_task_timeout_secs = 5
+192.168.4.113:22	net.ipv6.conf.all.disable_ipv6 = 0
+192.168.4.113:22	net.ipv6.conf.default.disable_ipv6 = 0
+192.168.4.113:22	net.ipv6.conf.lo.disable_ipv6 = 0
+192.168.4.113:22	net.ipv6.conf.all.forwarding = 1
+192.168.4.113:22	fs.file-max = 1048576 # sealos
+192.168.4.113:22	net.bridge.bridge-nf-call-ip6tables = 1 # sealos
+192.168.4.113:22	net.bridge.bridge-nf-call-iptables = 1 # sealos
+192.168.4.113:22	net.core.somaxconn = 65535 # sealos
+192.168.4.113:22	net.ipv4.conf.all.rp_filter = 0 # sealos
+192.168.4.113:22	net.ipv4.ip_forward = 1 # sealos
+192.168.4.113:22	net.ipv4.ip_local_port_range = 1024 65535 # sealos
+192.168.4.113:22	net.ipv4.tcp_keepalive_intvl = 30 # sealos
+192.168.4.113:22	net.ipv4.tcp_keepalive_time = 600 # sealos
+192.168.4.113:22	net.ipv4.vs.conn_reuse_mode = 0 # sealos
+192.168.4.113:22	net.ipv4.vs.conntrack = 1 # sealos
+192.168.4.113:22	net.ipv6.conf.all.forwarding = 1 # sealos
+192.168.4.113:22	vm.max_map_count = 2147483642 # sealos
+192.168.4.114:22	* Applying /etc/sysctl.d/10-console-messages.conf ...
+192.168.4.114:22	* Applying /etc/sysctl.d/10-ipv6-privacy.conf ...
+192.168.4.114:22	* Applying /etc/sysctl.d/10-kernel-hardening.conf ...
+192.168.4.114:22	* Applying /etc/sysctl.d/10-magic-sysrq.conf ...
+192.168.4.114:22	* Applying /etc/sysctl.d/10-map-count.conf ...
+192.168.4.114:22	* Applying /etc/sysctl.d/10-network-security.conf ...
+192.168.4.114:22	* Applying /etc/sysctl.d/10-ptrace.conf ...
+192.168.4.114:22	* Applying /etc/sysctl.d/10-zeropage.conf ...
+192.168.4.114:22	* Applying /usr/lib/sysctl.d/50-pid-max.conf ...
+192.168.4.114:22	* Applying /etc/sysctl.d/99-cloudimg-ipv6.conf ...
+192.168.4.114:22	* Applying /usr/lib/sysctl.d/99-protect-links.conf ...
+192.168.4.114:22	* Applying /etc/sysctl.d/99-sysctl.conf ...
+192.168.4.114:22	* Applying /etc/sysctl.d/k8s.conf ...
+192.168.4.114:22	* Applying /etc/sysctl.conf ...
+192.168.4.114:22	kernel.apparmor_restrict_unprivileged_userns = 1
+192.168.4.114:22	net.core.default_qdisc = fq_codel
+192.168.4.114:22	kernel.printk = 4 4 1 7
+192.168.4.114:22	net.ipv6.conf.all.use_tempaddr = 2
+192.168.4.114:22	net.ipv6.conf.default.use_tempaddr = 2
+192.168.4.114:22	kernel.kptr_restrict = 1
+192.168.4.114:22	kernel.sysrq = 176
+192.168.4.114:22	vm.max_map_count = 1048576
+192.168.4.114:22	net.ipv4.conf.default.rp_filter = 2
+192.168.4.114:22	net.ipv4.conf.all.rp_filter = 2
+192.168.4.114:22	kernel.yama.ptrace_scope = 1
+192.168.4.114:22	vm.mmap_min_addr = 65536
+192.168.4.114:22	kernel.pid_max = 4194304
+192.168.4.114:22	net.ipv6.conf.all.use_tempaddr = 0
+192.168.4.114:22	net.ipv6.conf.default.use_tempaddr = 0
+192.168.4.114:22	fs.protected_fifos = 1
+192.168.4.114:22	fs.protected_hardlinks = 1
+192.168.4.114:22	fs.protected_regular = 2
+192.168.4.114:22	fs.protected_symlinks = 1
+192.168.4.114:22	net.ipv4.conf.default.rp_filter = 1
+192.168.4.114:22	net.ipv4.conf.all.rp_filter = 1
+192.168.4.114:22	net.ipv4.ip_forward = 1
+192.168.4.114:22	net.bridge.bridge-nf-call-arptables = 1
+192.168.4.114:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.114:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.114:22	net.ipv4.ip_local_reserved_ports = 30000-32767
+192.168.4.114:22	net.core.netdev_max_backlog = 65535
+192.168.4.114:22	net.core.rmem_max = 33554432
+192.168.4.114:22	net.core.wmem_max = 33554432
+192.168.4.114:22	net.core.somaxconn = 32768
+192.168.4.114:22	net.ipv4.tcp_max_syn_backlog = 1048576
+192.168.4.114:22	net.ipv4.neigh.default.gc_thresh1 = 512
+192.168.4.114:22	net.ipv4.neigh.default.gc_thresh2 = 2048
+192.168.4.114:22	net.ipv4.neigh.default.gc_thresh3 = 4096
+192.168.4.114:22	net.ipv4.tcp_retries2 = 15
+192.168.4.114:22	net.ipv4.tcp_max_tw_buckets = 1048576
+192.168.4.114:22	net.ipv4.tcp_max_orphans = 65535
+192.168.4.114:22	net.ipv4.tcp_keepalive_time = 600
+192.168.4.114:22	net.ipv4.tcp_keepalive_intvl = 30
+192.168.4.114:22	net.ipv4.tcp_keepalive_probes = 10
+192.168.4.114:22	net.ipv4.udp_rmem_min = 131072
+192.168.4.114:22	net.ipv4.udp_wmem_min = 131072
+192.168.4.114:22	net.ipv4.conf.all.arp_accept = 1
+192.168.4.114:22	net.ipv4.conf.default.arp_accept = 1
+192.168.4.114:22	net.ipv4.conf.all.arp_ignore = 1
+192.168.4.114:22	net.ipv4.conf.default.arp_ignore = 1
+192.168.4.114:22	vm.max_map_count = 262144
+192.168.4.114:22	vm.swappiness = 0
+192.168.4.114:22	vm.overcommit_memory = 0
+192.168.4.114:22	fs.inotify.max_user_instances = 524288
+192.168.4.114:22	fs.inotify.max_user_watches = 524288
+192.168.4.114:22	fs.pipe-max-size = 4194304
+192.168.4.114:22	fs.aio-max-nr = 262144
+192.168.4.114:22	kernel.pid_max = 65535
+192.168.4.114:22	kernel.watchdog_thresh = 5
+192.168.4.114:22	kernel.hung_task_timeout_secs = 5
+192.168.4.114:22	net.ipv6.conf.all.disable_ipv6 = 0
+192.168.4.114:22	net.ipv6.conf.default.disable_ipv6 = 0
+192.168.4.114:22	net.ipv6.conf.lo.disable_ipv6 = 0
+192.168.4.114:22	net.ipv6.conf.all.forwarding = 1
+192.168.4.114:22	fs.file-max = 1048576 # sealos
+192.168.4.114:22	net.bridge.bridge-nf-call-ip6tables = 1 # sealos
+192.168.4.114:22	net.bridge.bridge-nf-call-iptables = 1 # sealos
+192.168.4.114:22	net.core.somaxconn = 65535 # sealos
+192.168.4.114:22	net.ipv4.conf.all.rp_filter = 0 # sealos
+192.168.4.114:22	net.ipv4.ip_forward = 1 # sealos
+192.168.4.114:22	net.ipv4.ip_local_port_range = 1024 65535 # sealos
+192.168.4.114:22	net.ipv4.tcp_keepalive_intvl = 30 # sealos
+192.168.4.114:22	net.ipv4.tcp_keepalive_time = 600 # sealos
+192.168.4.114:22	net.ipv4.vs.conn_reuse_mode = 0 # sealos
+192.168.4.114:22	net.ipv4.vs.conntrack = 1 # sealos
+192.168.4.114:22	net.ipv6.conf.all.forwarding = 1 # sealos
+192.168.4.114:22	vm.max_map_count = 2147483642 # sealos
+192.168.4.114:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.114:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.114:22	net.ipv4.ip_forward = 1
+192.168.4.114:22	net.ipv4.conf.default.rp_filter = 1
+192.168.4.114:22	net.ipv4.conf.all.rp_filter = 1
+192.168.4.114:22	net.ipv4.ip_forward = 1
+192.168.4.114:22	net.bridge.bridge-nf-call-arptables = 1
+192.168.4.114:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.114:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.114:22	net.ipv4.ip_local_reserved_ports = 30000-32767
+192.168.4.114:22	net.core.netdev_max_backlog = 65535
+192.168.4.114:22	net.core.rmem_max = 33554432
+192.168.4.114:22	net.core.wmem_max = 33554432
+192.168.4.114:22	net.core.somaxconn = 32768
+192.168.4.114:22	net.ipv4.tcp_max_syn_backlog = 1048576
+192.168.4.114:22	net.ipv4.neigh.default.gc_thresh1 = 512
+192.168.4.114:22	net.ipv4.neigh.default.gc_thresh2 = 2048
+192.168.4.114:22	net.ipv4.neigh.default.gc_thresh3 = 4096
+192.168.4.114:22	net.ipv4.tcp_retries2 = 15
+192.168.4.114:22	net.ipv4.tcp_max_tw_buckets = 1048576
+192.168.4.114:22	net.ipv4.tcp_max_orphans = 65535
+192.168.4.114:22	net.ipv4.tcp_keepalive_time = 600
+192.168.4.114:22	net.ipv4.tcp_keepalive_intvl = 30
+192.168.4.114:22	net.ipv4.tcp_keepalive_probes = 10
+192.168.4.114:22	net.ipv4.udp_rmem_min = 131072
+192.168.4.114:22	net.ipv4.udp_wmem_min = 131072
+192.168.4.114:22	net.ipv4.conf.all.arp_accept = 1
+192.168.4.114:22	net.ipv4.conf.default.arp_accept = 1
+192.168.4.114:22	net.ipv4.conf.all.arp_ignore = 1
+192.168.4.114:22	net.ipv4.conf.default.arp_ignore = 1
+192.168.4.114:22	vm.max_map_count = 262144
+192.168.4.114:22	vm.swappiness = 0
+192.168.4.114:22	vm.overcommit_memory = 0
+192.168.4.114:22	fs.inotify.max_user_instances = 524288
+192.168.4.114:22	fs.inotify.max_user_watches = 524288
+192.168.4.114:22	fs.pipe-max-size = 4194304
+192.168.4.114:22	fs.aio-max-nr = 262144
+192.168.4.114:22	kernel.pid_max = 65535
+192.168.4.114:22	kernel.watchdog_thresh = 5
+192.168.4.114:22	kernel.hung_task_timeout_secs = 5
+192.168.4.114:22	net.ipv6.conf.all.disable_ipv6 = 0
+192.168.4.114:22	net.ipv6.conf.default.disable_ipv6 = 0
+192.168.4.114:22	net.ipv6.conf.lo.disable_ipv6 = 0
+192.168.4.114:22	net.ipv6.conf.all.forwarding = 1
+192.168.4.114:22	fs.file-max = 1048576 # sealos
+192.168.4.114:22	net.bridge.bridge-nf-call-ip6tables = 1 # sealos
+192.168.4.114:22	net.bridge.bridge-nf-call-iptables = 1 # sealos
+192.168.4.114:22	net.core.somaxconn = 65535 # sealos
+192.168.4.114:22	net.ipv4.conf.all.rp_filter = 0 # sealos
+192.168.4.114:22	net.ipv4.ip_forward = 1 # sealos
+192.168.4.114:22	net.ipv4.ip_local_port_range = 1024 65535 # sealos
+192.168.4.114:22	net.ipv4.tcp_keepalive_intvl = 30 # sealos
+192.168.4.114:22	net.ipv4.tcp_keepalive_time = 600 # sealos
+192.168.4.114:22	net.ipv4.vs.conn_reuse_mode = 0 # sealos
+192.168.4.114:22	net.ipv4.vs.conntrack = 1 # sealos
+192.168.4.114:22	net.ipv6.conf.all.forwarding = 1 # sealos
+192.168.4.114:22	vm.max_map_count = 2147483642 # sealos
+192.168.4.112:22	 INFO [2026-03-03 02:54:56] >> image-cri-shim is running 
+192.168.4.112:22	 INFO [2026-03-03 02:54:56] >> init shim success 
+192.168.4.112:22	127.0.0.1 localhost
+192.168.4.112:22	::1 localhost ip6-localhost ip6-loopback
+192.168.4.114:22	 INFO [2026-03-03 02:54:56] >> pull pause image sealos.hub:5000/pause:3.9 
+192.168.4.113:22	 INFO [2026-03-03 02:54:56] >> pull pause image sealos.hub:5000/pause:3.9 
+192.168.4.112:22	Firewall stopped and disabled on system startup
+192.168.4.112:22	* Applying /usr/lib/sysctl.d/10-apparmor.conf ...
+192.168.4.112:22	* Applying /etc/sysctl.d/10-bufferbloat.conf ...
+192.168.4.112:22	* Applying /etc/sysctl.d/10-console-messages.conf ...
+192.168.4.112:22	* Applying /etc/sysctl.d/10-ipv6-privacy.conf ...
+192.168.4.112:22	* Applying /etc/sysctl.d/10-kernel-hardening.conf ...
+192.168.4.112:22	* Applying /etc/sysctl.d/10-magic-sysrq.conf ...
+192.168.4.112:22	* Applying /etc/sysctl.d/10-map-count.conf ...
+192.168.4.112:22	* Applying /etc/sysctl.d/10-network-security.conf ...
+192.168.4.112:22	* Applying /etc/sysctl.d/10-ptrace.conf ...
+192.168.4.112:22	* Applying /etc/sysctl.d/10-zeropage.conf ...
+192.168.4.112:22	* Applying /usr/lib/sysctl.d/50-pid-max.conf ...
+192.168.4.112:22	* Applying /etc/sysctl.d/99-cloudimg-ipv6.conf ...
+192.168.4.112:22	* Applying /usr/lib/sysctl.d/99-protect-links.conf ...
+192.168.4.112:22	* Applying /etc/sysctl.d/99-sysctl.conf ...
+192.168.4.112:22	* Applying /etc/sysctl.d/k8s.conf ...
+192.168.4.112:22	* Applying /etc/sysctl.conf ...
+192.168.4.112:22	kernel.apparmor_restrict_unprivileged_userns = 1
+192.168.4.112:22	net.core.default_qdisc = fq_codel
+192.168.4.112:22	kernel.printk = 4 4 1 7
+192.168.4.112:22	net.ipv6.conf.all.use_tempaddr = 2
+192.168.4.112:22	net.ipv6.conf.default.use_tempaddr = 2
+192.168.4.112:22	kernel.kptr_restrict = 1
+192.168.4.112:22	kernel.sysrq = 176
+192.168.4.112:22	vm.max_map_count = 1048576
+192.168.4.112:22	net.ipv4.conf.default.rp_filter = 2
+192.168.4.112:22	net.ipv4.conf.all.rp_filter = 2
+192.168.4.112:22	kernel.yama.ptrace_scope = 1
+192.168.4.112:22	vm.mmap_min_addr = 65536
+192.168.4.112:22	kernel.pid_max = 4194304
+192.168.4.112:22	net.ipv6.conf.all.use_tempaddr = 0
+192.168.4.112:22	net.ipv6.conf.default.use_tempaddr = 0
+192.168.4.112:22	fs.protected_fifos = 1
+192.168.4.112:22	fs.protected_hardlinks = 1
+192.168.4.112:22	fs.protected_regular = 2
+192.168.4.112:22	fs.protected_symlinks = 1
+192.168.4.112:22	net.ipv4.conf.default.rp_filter = 1
+192.168.4.112:22	net.ipv4.conf.all.rp_filter = 1
+192.168.4.112:22	net.ipv4.ip_forward = 1
+192.168.4.112:22	net.bridge.bridge-nf-call-arptables = 1
+192.168.4.112:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.112:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.112:22	net.ipv4.ip_local_reserved_ports = 30000-32767
+192.168.4.112:22	net.core.netdev_max_backlog = 65535
+192.168.4.112:22	net.core.rmem_max = 33554432
+192.168.4.112:22	net.core.wmem_max = 33554432
+192.168.4.112:22	net.core.somaxconn = 32768
+192.168.4.112:22	net.ipv4.tcp_max_syn_backlog = 1048576
+192.168.4.112:22	net.ipv4.neigh.default.gc_thresh1 = 512
+192.168.4.112:22	net.ipv4.neigh.default.gc_thresh2 = 2048
+192.168.4.112:22	net.ipv4.neigh.default.gc_thresh3 = 4096
+192.168.4.112:22	net.ipv4.tcp_retries2 = 15
+192.168.4.112:22	net.ipv4.tcp_max_tw_buckets = 1048576
+192.168.4.112:22	net.ipv4.tcp_max_orphans = 65535
+192.168.4.112:22	net.ipv4.tcp_keepalive_time = 600
+192.168.4.112:22	net.ipv4.tcp_keepalive_intvl = 30
+192.168.4.112:22	net.ipv4.tcp_keepalive_probes = 10
+192.168.4.112:22	net.ipv4.udp_rmem_min = 131072
+192.168.4.112:22	net.ipv4.udp_wmem_min = 131072
+192.168.4.112:22	net.ipv4.conf.all.arp_accept = 1
+192.168.4.112:22	net.ipv4.conf.default.arp_accept = 1
+192.168.4.112:22	net.ipv4.conf.all.arp_ignore = 1
+192.168.4.112:22	net.ipv4.conf.default.arp_ignore = 1
+192.168.4.112:22	vm.max_map_count = 262144
+192.168.4.112:22	vm.swappiness = 0
+192.168.4.112:22	vm.overcommit_memory = 0
+192.168.4.112:22	fs.inotify.max_user_instances = 524288
+192.168.4.112:22	fs.inotify.max_user_watches = 524288
+192.168.4.112:22	fs.pipe-max-size = 4194304
+192.168.4.112:22	fs.aio-max-nr = 262144
+192.168.4.112:22	kernel.pid_max = 65535
+192.168.4.112:22	kernel.watchdog_thresh = 5
+192.168.4.112:22	kernel.hung_task_timeout_secs = 5
+192.168.4.112:22	net.ipv6.conf.all.disable_ipv6 = 0
+192.168.4.112:22	net.ipv6.conf.default.disable_ipv6 = 0
+192.168.4.112:22	net.ipv6.conf.lo.disable_ipv6 = 0
+192.168.4.112:22	net.ipv6.conf.all.forwarding = 1
+192.168.4.112:22	fs.file-max = 1048576 # sealos
+192.168.4.112:22	net.bridge.bridge-nf-call-ip6tables = 1 # sealos
+192.168.4.112:22	net.bridge.bridge-nf-call-iptables = 1 # sealos
+192.168.4.112:22	net.core.somaxconn = 65535 # sealos
+192.168.4.112:22	net.ipv4.conf.all.rp_filter = 0 # sealos
+192.168.4.112:22	net.ipv4.ip_forward = 1 # sealos
+192.168.4.112:22	net.ipv4.ip_local_port_range = 1024 65535 # sealos
+192.168.4.112:22	net.ipv4.tcp_keepalive_intvl = 30 # sealos
+192.168.4.112:22	net.ipv4.tcp_keepalive_time = 600 # sealos
+192.168.4.112:22	net.ipv4.vs.conn_reuse_mode = 0 # sealos
+192.168.4.112:22	net.ipv4.vs.conntrack = 1 # sealos
+192.168.4.112:22	net.ipv6.conf.all.forwarding = 1 # sealos
+192.168.4.112:22	vm.max_map_count = 2147483642 # sealos
+192.168.4.112:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.112:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.112:22	net.ipv4.ip_forward = 1
+192.168.4.112:22	net.ipv4.conf.default.rp_filter = 1
+192.168.4.112:22	net.ipv4.conf.all.rp_filter = 1
+192.168.4.112:22	net.ipv4.ip_forward = 1
+192.168.4.112:22	net.bridge.bridge-nf-call-arptables = 1
+192.168.4.112:22	net.bridge.bridge-nf-call-ip6tables = 1
+192.168.4.112:22	net.bridge.bridge-nf-call-iptables = 1
+192.168.4.112:22	net.ipv4.ip_local_reserved_ports = 30000-32767
+192.168.4.112:22	net.core.netdev_max_backlog = 65535
+192.168.4.112:22	net.core.rmem_max = 33554432
+192.168.4.112:22	net.core.wmem_max = 33554432
+192.168.4.112:22	net.core.somaxconn = 32768
+192.168.4.112:22	net.ipv4.tcp_max_syn_backlog = 1048576
+192.168.4.112:22	net.ipv4.neigh.default.gc_thresh1 = 512
+192.168.4.112:22	net.ipv4.neigh.default.gc_thresh2 = 2048
+192.168.4.112:22	net.ipv4.neigh.default.gc_thresh3 = 4096
+192.168.4.112:22	net.ipv4.tcp_retries2 = 15
+192.168.4.112:22	net.ipv4.tcp_max_tw_buckets = 1048576
+192.168.4.112:22	net.ipv4.tcp_max_orphans = 65535
+192.168.4.112:22	net.ipv4.tcp_keepalive_time = 600
+192.168.4.112:22	net.ipv4.tcp_keepalive_intvl = 30
+192.168.4.112:22	net.ipv4.tcp_keepalive_probes = 10
+192.168.4.112:22	net.ipv4.udp_rmem_min = 131072
+192.168.4.112:22	net.ipv4.udp_wmem_min = 131072
+192.168.4.112:22	net.ipv4.conf.all.arp_accept = 1
+192.168.4.112:22	net.ipv4.conf.default.arp_accept = 1
+192.168.4.112:22	net.ipv4.conf.all.arp_ignore = 1
+192.168.4.112:22	net.ipv4.conf.default.arp_ignore = 1
+192.168.4.112:22	vm.max_map_count = 262144
+192.168.4.112:22	vm.swappiness = 0
+192.168.4.112:22	vm.overcommit_memory = 0
+192.168.4.112:22	fs.inotify.max_user_instances = 524288
+192.168.4.112:22	fs.inotify.max_user_watches = 524288
+192.168.4.112:22	fs.pipe-max-size = 4194304
+192.168.4.112:22	fs.aio-max-nr = 262144
+192.168.4.112:22	kernel.pid_max = 65535
+192.168.4.112:22	kernel.watchdog_thresh = 5
+192.168.4.112:22	kernel.hung_task_timeout_secs = 5
+192.168.4.112:22	net.ipv6.conf.all.disable_ipv6 = 0
+192.168.4.112:22	net.ipv6.conf.default.disable_ipv6 = 0
+192.168.4.112:22	net.ipv6.conf.lo.disable_ipv6 = 0
+192.168.4.112:22	net.ipv6.conf.all.forwarding = 1
+192.168.4.112:22	fs.file-max = 1048576 # sealos
+192.168.4.112:22	net.bridge.bridge-nf-call-ip6tables = 1 # sealos
+192.168.4.112:22	net.bridge.bridge-nf-call-iptables = 1 # sealos
+192.168.4.112:22	net.core.somaxconn = 65535 # sealos
+192.168.4.112:22	net.ipv4.conf.all.rp_filter = 0 # sealos
+192.168.4.112:22	net.ipv4.ip_forward = 1 # sealos
+192.168.4.112:22	net.ipv4.ip_local_port_range = 1024 65535 # sealos
+192.168.4.112:22	net.ipv4.tcp_keepalive_intvl = 30 # sealos
+192.168.4.112:22	net.ipv4.tcp_keepalive_time = 600 # sealos
+192.168.4.112:22	net.ipv4.vs.conn_reuse_mode = 0 # sealos
+192.168.4.112:22	net.ipv4.vs.conntrack = 1 # sealos
+192.168.4.112:22	net.ipv6.conf.all.forwarding = 1 # sealos
+192.168.4.112:22	vm.max_map_count = 2147483642 # sealos
+192.168.4.112:22	 INFO [2026-03-03 02:54:57] >> pull pause image sealos.hub:5000/pause:3.9 
+192.168.4.117:22	Image is up to date for sha256:e6f1816883972d4be47bd48879a08919b96afcd344132622e4d444987919323c
+192.168.4.115:22	Image is up to date for sha256:e6f1816883972d4be47bd48879a08919b96afcd344132622e4d444987919323c
+192.168.4.116:22	Image is up to date for sha256:e6f1816883972d4be47bd48879a08919b96afcd344132622e4d444987919323c
+192.168.4.114:22	Image is up to date for sha256:e6f1816883972d4be47bd48879a08919b96afcd344132622e4d444987919323c
+192.168.4.113:22	Image is up to date for sha256:e6f1816883972d4be47bd48879a08919b96afcd344132622e4d444987919323c
+192.168.4.112:22	Image is up to date for sha256:e6f1816883972d4be47bd48879a08919b96afcd344132622e4d444987919323c
+192.168.4.117:22	 INFO [2026-03-03 02:55:02] >> init kubelet success 
+192.168.4.117:22	 INFO [2026-03-03 02:55:02] >> init rootfs success 
+192.168.4.115:22	 INFO [2026-03-03 02:55:02] >> init kubelet success 
+192.168.4.115:22	 INFO [2026-03-03 02:55:02] >> init rootfs success 
+192.168.4.116:22	 INFO [2026-03-03 02:55:02] >> init kubelet success 
+192.168.4.116:22	 INFO [2026-03-03 02:55:02] >> init rootfs success 
+192.168.4.114:22	 INFO [2026-03-03 02:55:02] >> init kubelet success 
+192.168.4.114:22	 INFO [2026-03-03 02:55:02] >> init rootfs success 
+192.168.4.113:22	 INFO [2026-03-03 02:55:02] >> init kubelet success 
+192.168.4.113:22	 INFO [2026-03-03 02:55:02] >> init rootfs success 
+192.168.4.112:22	 INFO [2026-03-03 02:55:02] >> init kubelet success 
+192.168.4.112:22	 INFO [2026-03-03 02:55:02] >> init rootfs success 
+2026-03-03T02:55:02 info Executing pipeline Init in CreateProcessor.
+2026-03-03T02:55:03 info using v1beta3 kubeadm config
+2026-03-03T02:55:03 info Copying kubeadm config to master0
+2026-03-03T02:55:03 info start to generate cert and kubeConfig...1, 529 it/s)
+2026-03-03T02:55:03 info start to generate and copy certs to masters...
+2026-03-03T02:55:03 info apiserver altNames : {map[apiserver.cluster.local:apiserver.cluster.local kubernetes:kubernetes kubernetes.default:kubernetes.default kubernetes.default.svc:kubernetes.default.svc kubernetes.default.svc.cluster.local:kubernetes.default.svc.cluster.local localhost:localhost master-1:master-1] map[10.103.97.2:10.103.97.2 10.96.0.1:10.96.0.1 127.0.0.1:127.0.0.1 192.168.4.112:192.168.4.112 192.168.4.113:192.168.4.113 192.168.4.114:192.168.4.114]}
+2026-03-03T02:55:03 info Etcd altnames : {map[localhost:localhost master-1:master-1] map[127.0.0.1:127.0.0.1 192.168.4.112:192.168.4.112 ::1:::1]}, commonName : master-1
+2026-03-03T02:55:06 info start to copy etc pki files to masters
+2026-03-03T02:55:06 info start to create kubeconfig...                                 
+2026-03-03T02:55:08 info start to copy kubeconfig files to masters
+2026-03-03T02:55:08 info start to copy static files to masters(1/1, 507 it/s)
+2026-03-03T02:55:08 info start to init master0...
+2026-03-03T02:55:08 info start to pull images: sealos.hub:5000/kube-apiserver:v1.29.0, sealos.hub:5000/kube-controller-manager:v1.29.0, sealos.hub:5000/kube-scheduler:v1.29.0, sealos.hub:5000/kube-proxy:v1.29.0, sealos.hub:5000/coredns/coredns:v1.11.1, sealos.hub:5000/pause:3.9, sealos.hub:5000/etcd:3.5.10-0
+192.168.4.112:22	Image is up to date for sha256:1443a367b16d37ad24612befe16af121093902d73600b4c4f555cf4b22a37ab5
+2026-03-03T02:55:14 info succeeded in pulling image sealos.hub:5000/kube-apiserver:v1.29.0
+192.168.4.112:22	Image is up to date for sha256:0824682bcdc8eb985abba5995682c798e1949714458927257f746ef123be4242
+2026-03-03T02:55:18 info succeeded in pulling image sealos.hub:5000/kube-controller-manager:v1.29.0
+192.168.4.112:22	Image is up to date for sha256:7ace497ddb8e8ad5ebe83346c5df72596b6d6548b2ae91bd62eec334e49c6ccd
+2026-03-03T02:55:21 info succeeded in pulling image sealos.hub:5000/kube-scheduler:v1.29.0
+192.168.4.112:22	Image is up to date for sha256:98262743b26f9ab7008e9518de18b5063a1d72d82c8db374ca3d37a4a7ea2b3d
+2026-03-03T02:55:24 info succeeded in pulling image sealos.hub:5000/kube-proxy:v1.29.0
+192.168.4.112:22	Image is up to date for sha256:cbb01a7bd410dc08ba382018ab909a674fb0e48687f0c00797ed5bc34fcc6bb4
+2026-03-03T02:55:29 info succeeded in pulling image sealos.hub:5000/coredns/coredns:v1.11.1
+192.168.4.112:22	Image is up to date for sha256:e6f1816883972d4be47bd48879a08919b96afcd344132622e4d444987919323c
+2026-03-03T02:55:31 info succeeded in pulling image sealos.hub:5000/pause:3.9
+192.168.4.112:22	Image is up to date for sha256:a0eed15eed4498c145ef2f1883fcd300d7adbb759df73c901abd5383dda668e7
+2026-03-03T02:55:39 info succeeded in pulling image sealos.hub:5000/etcd:3.5.10-0
+192.168.4.112:22	W0303 02:55:39.329417    3012 initconfiguration.go:312] error unmarshaling configuration schema.GroupVersionKind{Group:"kubeproxy.config.k8s.io", Version:"v1alpha1", Kind:"KubeProxyConfiguration"}: strict decoding error: unknown field "logging.options.text"
+192.168.4.112:22	W0303 02:55:39.333269    3012 initconfiguration.go:312] error unmarshaling configuration schema.GroupVersionKind{Group:"kubelet.config.k8s.io", Version:"v1beta1", Kind:"KubeletConfiguration"}: strict decoding error: unknown field "containerLogMaxWorkers", unknown field "containerLogMonitorInterval", unknown field "logging.options.text", unknown field "podLogsDir"
+192.168.4.112:22	W0303 02:55:39.334439    3012 configset.go:177] error unmarshaling configuration schema.GroupVersionKind{Group:"kubeproxy.config.k8s.io", Version:"v1alpha1", Kind:"KubeProxyConfiguration"}: strict decoding error: unknown field "logging.options.text"
+192.168.4.112:22	W0303 02:55:39.336179    3012 configset.go:177] error unmarshaling configuration schema.GroupVersionKind{Group:"kubelet.config.k8s.io", Version:"v1beta1", Kind:"KubeletConfiguration"}: strict decoding error: unknown field "containerLogMaxWorkers", unknown field "containerLogMonitorInterval", unknown field "logging.options.text", unknown field "podLogsDir"
+192.168.4.112:22	W0303 02:55:39.337753    3012 utils.go:69] The recommended value for "healthzBindAddress" in "KubeletConfiguration" is: 127.0.0.1; the provided value is: 0.0.0.0
+192.168.4.112:22	[init] Using Kubernetes version: v1.29.0
+192.168.4.112:22	[preflight] Running pre-flight checks
+192.168.4.112:22	[preflight] Pulling images required for setting up a Kubernetes cluster
+192.168.4.112:22	[preflight] This might take a minute or two, depending on the speed of your internet connection
+192.168.4.112:22	[preflight] You can also perform this action in beforehand using 'kubeadm config images pull'
+192.168.4.112:22	W0303 02:55:39.555537    3012 checks.go:835] detected that the sandbox image "sealos.hub:5000/pause:3.9" of the container runtime is inconsistent with that used by kubeadm. It is recommended that using "registry.k8s.io/pause:3.9" as the CRI sandbox image.
+192.168.4.112:22	[certs] Using certificateDir folder "/etc/kubernetes/pki"
+192.168.4.112:22	[certs] Using existing ca certificate authority
+192.168.4.112:22	[certs] Using existing apiserver certificate and key on disk
+192.168.4.112:22	[certs] Using existing apiserver-kubelet-client certificate and key on disk
+192.168.4.112:22	[certs] Using existing front-proxy-ca certificate authority
+192.168.4.112:22	[certs] Using existing front-proxy-client certificate and key on disk
+192.168.4.112:22	[certs] Using existing etcd/ca certificate authority
+192.168.4.112:22	[certs] Using existing etcd/server certificate and key on disk
+192.168.4.112:22	[certs] Using existing etcd/peer certificate and key on disk
+192.168.4.112:22	[certs] Using existing etcd/healthcheck-client certificate and key on disk
+192.168.4.112:22	[certs] Using existing apiserver-etcd-client certificate and key on disk
+192.168.4.112:22	[certs] Using the existing "sa" key
+192.168.4.112:22	[kubeconfig] Using kubeconfig folder "/etc/kubernetes"
+192.168.4.112:22	[kubeconfig] Using existing kubeconfig file: "/etc/kubernetes/admin.conf"
+192.168.4.112:22	[kubeconfig] Writing "super-admin.conf" kubeconfig file
+192.168.4.112:22	[kubeconfig] Using existing kubeconfig file: "/etc/kubernetes/kubelet.conf"
+192.168.4.112:22	W0303 02:55:40.542211    3012 kubeconfig.go:273] a kubeconfig file "/etc/kubernetes/controller-manager.conf" exists already but has an unexpected API Server URL: expected: https://192.168.4.112:6443, got: https://apiserver.cluster.local:6443
+192.168.4.112:22	[kubeconfig] Using existing kubeconfig file: "/etc/kubernetes/controller-manager.conf"
+192.168.4.112:22	W0303 02:55:40.756862    3012 kubeconfig.go:273] a kubeconfig file "/etc/kubernetes/scheduler.conf" exists already but has an unexpected API Server URL: expected: https://192.168.4.112:6443, got: https://apiserver.cluster.local:6443
+192.168.4.112:22	[kubeconfig] Using existing kubeconfig file: "/etc/kubernetes/scheduler.conf"
+192.168.4.112:22	[etcd] Creating static Pod manifest for local etcd in "/etc/kubernetes/manifests"
+192.168.4.112:22	[control-plane] Using manifest folder "/etc/kubernetes/manifests"
+192.168.4.112:22	[control-plane] Creating static Pod manifest for "kube-apiserver"
+192.168.4.112:22	[control-plane] Creating static Pod manifest for "kube-controller-manager"
+192.168.4.112:22	[control-plane] Creating static Pod manifest for "kube-scheduler"
+192.168.4.112:22	[kubelet-start] Writing kubelet environment file with flags to file "/var/lib/kubelet/kubeadm-flags.env"
+192.168.4.112:22	[kubelet-start] Writing kubelet configuration to file "/var/lib/kubelet/config.yaml"
+192.168.4.112:22	[kubelet-start] Starting the kubelet
+192.168.4.112:22	[wait-control-plane] Waiting for the kubelet to boot up the control plane as static Pods from directory "/etc/kubernetes/manifests". This can take up to 4m0s
+192.168.4.112:22	[apiclient] All control plane components are healthy after 8.504002 seconds
+192.168.4.112:22	[upload-config] Storing the configuration used in ConfigMap "kubeadm-config" in the "kube-system" Namespace
+192.168.4.112:22	[kubelet] Creating a ConfigMap "kubelet-config" in namespace kube-system with the configuration for the kubelets in the cluster
+192.168.4.112:22	[upload-certs] Skipping phase. Please see --upload-certs
+192.168.4.112:22	[mark-control-plane] Marking the node master-1 as control-plane by adding the labels: [node-role.kubernetes.io/control-plane node.kubernetes.io/exclude-from-external-load-balancers]
+192.168.4.112:22	[mark-control-plane] Marking the node master-1 as control-plane by adding the taints [node-role.kubernetes.io/control-plane:NoSchedule]
+192.168.4.112:22	[bootstrap-token] Configuring bootstrap tokens, cluster-info ConfigMap, RBAC Roles
+192.168.4.112:22	[bootstrap-token] Configured RBAC rules to allow Node Bootstrap tokens to get nodes
+192.168.4.112:22	[bootstrap-token] Configured RBAC rules to allow Node Bootstrap tokens to post CSRs in order for nodes to get long term certificate credentials
+192.168.4.112:22	[bootstrap-token] Configured RBAC rules to allow the csrapprover controller automatically approve CSRs from a Node Bootstrap Token
+192.168.4.112:22	[bootstrap-token] Configured RBAC rules to allow certificate rotation for all node client certificates in the cluster
+192.168.4.112:22	[bootstrap-token] Creating the "cluster-info" ConfigMap in the "kube-public" namespace
+192.168.4.112:22	[kubelet-finalize] Updating "/etc/kubernetes/kubelet.conf" to point to a rotatable kubelet client certificate and key
+192.168.4.112:22	[addons] Applied essential addon: CoreDNS
+192.168.4.112:22	[addons] Applied essential addon: kube-proxy
+192.168.4.112:22	
+192.168.4.112:22	Your Kubernetes control-plane has initialized successfully!
+192.168.4.112:22	
+192.168.4.112:22	To start using your cluster, you need to run the following as a regular user:
+192.168.4.112:22	
+192.168.4.112:22	  mkdir -p $HOME/.kube
+192.168.4.112:22	  sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+192.168.4.112:22	  sudo chown $(id -u):$(id -g) $HOME/.kube/config
+192.168.4.112:22	
+192.168.4.112:22	Alternatively, if you are the root user, you can run:
+192.168.4.112:22	
+192.168.4.112:22	  export KUBECONFIG=/etc/kubernetes/admin.conf
+192.168.4.112:22	
+192.168.4.112:22	You should now deploy a pod network to the cluster.
+192.168.4.112:22	Run "kubectl apply -f [podnetwork].yaml" with one of the options listed at:
+192.168.4.112:22	  https://kubernetes.io/docs/concepts/cluster-administration/addons/
+192.168.4.112:22	
+192.168.4.112:22	You can now join any number of control-plane nodes by copying certificate authorities
+192.168.4.112:22	and service account keys on each node and then running the following as root:
+192.168.4.112:22	
+192.168.4.112:22	  kubeadm join apiserver.cluster.local:6443 --token <value withheld> \
+192.168.4.112:22		--discovery-token-ca-cert-hash sha256:5936254a2112929db892a3803ab8f998decd84194dd39b8fe8ec7587c8f0faad \
+192.168.4.112:22		--control-plane --certificate-key <value withheld>
+192.168.4.112:22	
+192.168.4.112:22	Then you can join any number of worker nodes by running the following on each as root:
+192.168.4.112:22	
+192.168.4.112:22	kubeadm join apiserver.cluster.local:6443 --token <value withheld> \
+192.168.4.112:22		--discovery-token-ca-cert-hash sha256:5936254a2112929db892a3803ab8f998decd84194dd39b8fe8ec7587c8f0faad 
+2026-03-03T02:55:52 info Executing pipeline Join in CreateProcessor.
+2026-03-03T02:55:52 info [192.168.4.113:22 192.168.4.114:22] will be added as master
+2026-03-03T02:55:52 info start to send manifests to masters...
+2026-03-03T02:55:53 info start to copy static files to masters
+2026-03-03T02:55:53 info start to copy kubeconfig files to masters
+2026-03-03T02:55:53 info start to copy etc pki files to masters1/1, 502 it/s)
+2026-03-03T02:55:53 info start to get kubernetes token...                              
+2026-03-03T02:55:53 info start to copy kubeadm join config to master: 192.168.4.114:22
+2026-03-03T02:55:54 warn load rootfs kubeadm config error: Process exited with status 1, using default rootfs kubeadm config
+2026-03-03T02:55:54 info using v1beta3 kubeadm config
+2026-03-03T02:55:54 info start to copy kubeadm join config to master: 192.168.4.113:22
+2026-03-03T02:55:54 warn load rootfs kubeadm config error: Process exited with status 1, using default rootfs kubeadm config
+2026-03-03T02:55:55 info using v1beta3 kubeadm config
+2026-03-03T02:55:55 info fetch certSANs from kubeadm configmap(1/1, 502 it/s)
+2026-03-03T02:55:55 info start to join 192.168.4.113:22 as master
+2026-03-03T02:55:56 info start to pull images: sealos.hub:5000/kube-apiserver:v1.29.0, sealos.hub:5000/kube-controller-manager:v1.29.0, sealos.hub:5000/kube-scheduler:v1.29.0, sealos.hub:5000/kube-proxy:v1.29.0, sealos.hub:5000/coredns/coredns:v1.11.1, sealos.hub:5000/pause:3.9, sealos.hub:5000/etcd:3.5.10-0
+192.168.4.113:22	Image is up to date for sha256:1443a367b16d37ad24612befe16af121093902d73600b4c4f555cf4b22a37ab5
+2026-03-03T02:56:01 info succeeded in pulling image sealos.hub:5000/kube-apiserver:v1.29.0
+192.168.4.113:22	Image is up to date for sha256:0824682bcdc8eb985abba5995682c798e1949714458927257f746ef123be4242
+2026-03-03T02:56:04 info succeeded in pulling image sealos.hub:5000/kube-controller-manager:v1.29.0
+192.168.4.113:22	Image is up to date for sha256:7ace497ddb8e8ad5ebe83346c5df72596b6d6548b2ae91bd62eec334e49c6ccd
+2026-03-03T02:56:07 info succeeded in pulling image sealos.hub:5000/kube-scheduler:v1.29.0
+192.168.4.113:22	Image is up to date for sha256:98262743b26f9ab7008e9518de18b5063a1d72d82c8db374ca3d37a4a7ea2b3d
+2026-03-03T02:56:11 info succeeded in pulling image sealos.hub:5000/kube-proxy:v1.29.0
+192.168.4.113:22	Image is up to date for sha256:cbb01a7bd410dc08ba382018ab909a674fb0e48687f0c00797ed5bc34fcc6bb4
+2026-03-03T02:56:16 info succeeded in pulling image sealos.hub:5000/coredns/coredns:v1.11.1
+192.168.4.113:22	Image is up to date for sha256:e6f1816883972d4be47bd48879a08919b96afcd344132622e4d444987919323c
+2026-03-03T02:56:17 info succeeded in pulling image sealos.hub:5000/pause:3.9
+192.168.4.113:22	Image is up to date for sha256:a0eed15eed4498c145ef2f1883fcd300d7adbb759df73c901abd5383dda668e7
+2026-03-03T02:56:24 info succeeded in pulling image sealos.hub:5000/etcd:3.5.10-0
+192.168.4.113:22	2026-03-03T02:56:24 info apiserver altNames : {map[apiserver.cluster.local:apiserver.cluster.local kubernetes:kubernetes kubernetes.default:kubernetes.default kubernetes.default.svc:kubernetes.default.svc kubernetes.default.svc.cluster.local:kubernetes.default.svc.cluster.local localhost:localhost master-2:master-2] map[10.103.97.2:10.103.97.2 10.96.0.1:10.96.0.1 127.0.0.1:127.0.0.1 192.168.4.112:192.168.4.112 192.168.4.113:192.168.4.113 192.168.4.114:192.168.4.114]}
+192.168.4.113:22	2026-03-03T02:56:24 info Etcd altnames : {map[localhost:localhost master-2:master-2] map[127.0.0.1:127.0.0.1 192.168.4.113:192.168.4.113 ::1:::1]}, commonName : master-2
+192.168.4.113:22	2026-03-03T02:56:24 info sa.key sa.pub already exist
+192.168.4.113:22	[preflight] Running pre-flight checks
+192.168.4.113:22	[preflight] Reading configuration from the cluster...
+192.168.4.113:22	[preflight] FYI: You can look at this config file with 'kubectl -n kube-system get cm kubeadm-config -o yaml'
+192.168.4.113:22	W0303 02:56:26.379698   29980 utils.go:69] The recommended value for "healthzBindAddress" in "KubeletConfiguration" is: 127.0.0.1; the provided value is: 0.0.0.0
+192.168.4.113:22	[preflight] Running pre-flight checks before initializing the new control plane instance
+192.168.4.113:22	[preflight] Pulling images required for setting up a Kubernetes cluster
+192.168.4.113:22	[preflight] This might take a minute or two, depending on the speed of your internet connection
+192.168.4.113:22	[preflight] You can also perform this action in beforehand using 'kubeadm config images pull'
+192.168.4.113:22	W0303 02:56:26.442856   29980 checks.go:835] detected that the sandbox image "sealos.hub:5000/pause:3.9" of the container runtime is inconsistent with that used by kubeadm. It is recommended that using "registry.k8s.io/pause:3.9" as the CRI sandbox image.
+192.168.4.113:22	[download-certs] Downloading the certificates in Secret "kubeadm-certs" in the "kube-system" Namespace
+192.168.4.113:22	[download-certs] Saving the certificates to the folder: "/etc/kubernetes/pki"
+192.168.4.113:22	[certs] Using certificateDir folder "/etc/kubernetes/pki"
+192.168.4.113:22	[certs] Using the existing "front-proxy-client" certificate and key
+192.168.4.113:22	[certs] Using the existing "etcd/healthcheck-client" certificate and key
+192.168.4.113:22	[certs] Using the existing "etcd/server" certificate and key
+192.168.4.113:22	[certs] Using the existing "etcd/peer" certificate and key
+192.168.4.113:22	[certs] Using the existing "apiserver-etcd-client" certificate and key
+192.168.4.113:22	[certs] Using the existing "apiserver" certificate and key
+192.168.4.113:22	[certs] Using the existing "apiserver-kubelet-client" certificate and key
+192.168.4.113:22	[certs] Valid certificates and keys now exist in "/etc/kubernetes/pki"
+192.168.4.113:22	[certs] Using the existing "sa" key
+192.168.4.113:22	[kubeconfig] Generating kubeconfig files
+192.168.4.113:22	[kubeconfig] Using kubeconfig folder "/etc/kubernetes"
+192.168.4.113:22	[kubeconfig] Using existing kubeconfig file: "/etc/kubernetes/admin.conf"
+192.168.4.113:22	W0303 02:56:30.266596   29980 kubeconfig.go:273] a kubeconfig file "/etc/kubernetes/controller-manager.conf" exists already but has an unexpected API Server URL: expected: https://192.168.4.113:6443, got: https://apiserver.cluster.local:6443
+192.168.4.113:22	[kubeconfig] Using existing kubeconfig file: "/etc/kubernetes/controller-manager.conf"
+192.168.4.113:22	W0303 02:56:30.446046   29980 kubeconfig.go:273] a kubeconfig file "/etc/kubernetes/scheduler.conf" exists already but has an unexpected API Server URL: expected: https://192.168.4.113:6443, got: https://apiserver.cluster.local:6443
+192.168.4.113:22	[kubeconfig] Using existing kubeconfig file: "/etc/kubernetes/scheduler.conf"
+192.168.4.113:22	[control-plane] Using manifest folder "/etc/kubernetes/manifests"
+192.168.4.113:22	[control-plane] Creating static Pod manifest for "kube-apiserver"
+192.168.4.113:22	[control-plane] Creating static Pod manifest for "kube-controller-manager"
+192.168.4.113:22	[control-plane] Creating static Pod manifest for "kube-scheduler"
+192.168.4.113:22	[check-etcd] Checking that the etcd cluster is healthy
+192.168.4.113:22	[kubelet-start] Writing kubelet configuration to file "/var/lib/kubelet/config.yaml"
+192.168.4.113:22	[kubelet-start] Writing kubelet environment file with flags to file "/var/lib/kubelet/kubeadm-flags.env"
+192.168.4.113:22	[kubelet-start] Starting the kubelet
+192.168.4.113:22	[kubelet-start] Waiting for the kubelet to perform the TLS Bootstrap...
+192.168.4.113:22	[etcd] Announced new etcd member joining to the existing etcd cluster
+192.168.4.113:22	[etcd] Creating static Pod manifest for "etcd"
+192.168.4.113:22	{"level":"warn","ts":"2026-03-03T02:56:32.721433Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000341500/192.168.4.112:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.113:22	{"level":"warn","ts":"2026-03-03T02:56:32.829441Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000341500/192.168.4.112:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.113:22	{"level":"warn","ts":"2026-03-03T02:56:32.995832Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000341500/192.168.4.112:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.113:22	{"level":"warn","ts":"2026-03-03T02:56:33.224408Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000341500/192.168.4.112:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.113:22	{"level":"warn","ts":"2026-03-03T02:56:33.579409Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000341500/192.168.4.112:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.113:22	{"level":"warn","ts":"2026-03-03T02:56:34.118634Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000341500/192.168.4.112:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.113:22	{"level":"warn","ts":"2026-03-03T02:56:34.892958Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000341500/192.168.4.112:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.113:22	[etcd] Waiting for the new etcd member to join the cluster. This can take up to 40s
+192.168.4.113:22	The 'update-status' phase is deprecated and will be removed in a future release. Currently it performs no operation
+192.168.4.113:22	[mark-control-plane] Marking the node master-2 as control-plane by adding the labels: [node-role.kubernetes.io/control-plane node.kubernetes.io/exclude-from-external-load-balancers]
+192.168.4.113:22	[mark-control-plane] Marking the node master-2 as control-plane by adding the taints [node-role.kubernetes.io/control-plane:NoSchedule]
+192.168.4.113:22	
+192.168.4.113:22	This node has joined the cluster and a new control plane instance was created:
+192.168.4.113:22	
+192.168.4.113:22	* Certificate signing request was sent to apiserver and approval was received.
+192.168.4.113:22	* The Kubelet was informed of the new secure connection details.
+192.168.4.113:22	* Control plane label and taint were applied to the new node.
+192.168.4.113:22	* The Kubernetes control plane instances scaled up.
+192.168.4.113:22	* A new etcd member was added to the local/stacked etcd cluster.
+192.168.4.113:22	
+192.168.4.113:22	To start administering your cluster from this node, you need to run the following as a regular user:
+192.168.4.113:22	
+192.168.4.113:22		mkdir -p $HOME/.kube
+192.168.4.113:22		sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+192.168.4.113:22		sudo chown $(id -u):$(id -g) $HOME/.kube/config
+192.168.4.113:22	
+192.168.4.113:22	Run 'kubectl get nodes' to see this node join the cluster.
+192.168.4.113:22	
+192.168.4.113:22	2026-03-03T02:56:37 info domain apiserver.cluster.local delete success
+192.168.4.113:22	2026-03-03T02:56:37 info domain apiserver.cluster.local:192.168.4.113 append success
+2026-03-03T02:56:37 info succeeded in joining 192.168.4.113:22 as master
+2026-03-03T02:56:37 info start to join 192.168.4.114:22 as master
+2026-03-03T02:56:38 info start to pull images: sealos.hub:5000/kube-apiserver:v1.29.0, sealos.hub:5000/kube-controller-manager:v1.29.0, sealos.hub:5000/kube-scheduler:v1.29.0, sealos.hub:5000/kube-proxy:v1.29.0, sealos.hub:5000/coredns/coredns:v1.11.1, sealos.hub:5000/pause:3.9, sealos.hub:5000/etcd:3.5.10-0
+192.168.4.114:22	Image is up to date for sha256:1443a367b16d37ad24612befe16af121093902d73600b4c4f555cf4b22a37ab5
+2026-03-03T02:56:43 info succeeded in pulling image sealos.hub:5000/kube-apiserver:v1.29.0
+192.168.4.114:22	Image is up to date for sha256:0824682bcdc8eb985abba5995682c798e1949714458927257f746ef123be4242
+2026-03-03T02:56:47 info succeeded in pulling image sealos.hub:5000/kube-controller-manager:v1.29.0
+192.168.4.114:22	Image is up to date for sha256:7ace497ddb8e8ad5ebe83346c5df72596b6d6548b2ae91bd62eec334e49c6ccd
+2026-03-03T02:56:49 info succeeded in pulling image sealos.hub:5000/kube-scheduler:v1.29.0
+192.168.4.114:22	Image is up to date for sha256:98262743b26f9ab7008e9518de18b5063a1d72d82c8db374ca3d37a4a7ea2b3d
+2026-03-03T02:56:53 info succeeded in pulling image sealos.hub:5000/kube-proxy:v1.29.0
+192.168.4.114:22	Image is up to date for sha256:cbb01a7bd410dc08ba382018ab909a674fb0e48687f0c00797ed5bc34fcc6bb4
+2026-03-03T02:56:59 info succeeded in pulling image sealos.hub:5000/coredns/coredns:v1.11.1
+192.168.4.114:22	Image is up to date for sha256:e6f1816883972d4be47bd48879a08919b96afcd344132622e4d444987919323c
+2026-03-03T02:57:00 info succeeded in pulling image sealos.hub:5000/pause:3.9
+192.168.4.114:22	Image is up to date for sha256:a0eed15eed4498c145ef2f1883fcd300d7adbb759df73c901abd5383dda668e7
+2026-03-03T02:57:07 info succeeded in pulling image sealos.hub:5000/etcd:3.5.10-0
+192.168.4.114:22	2026-03-03T02:57:08 info apiserver altNames : {map[apiserver.cluster.local:apiserver.cluster.local kubernetes:kubernetes kubernetes.default:kubernetes.default kubernetes.default.svc:kubernetes.default.svc kubernetes.default.svc.cluster.local:kubernetes.default.svc.cluster.local localhost:localhost master-3:master-3] map[10.103.97.2:10.103.97.2 10.96.0.1:10.96.0.1 127.0.0.1:127.0.0.1 192.168.4.112:192.168.4.112 192.168.4.113:192.168.4.113 192.168.4.114:192.168.4.114]}
+192.168.4.114:22	2026-03-03T02:57:08 info Etcd altnames : {map[localhost:localhost master-3:master-3] map[127.0.0.1:127.0.0.1 192.168.4.114:192.168.4.114 ::1:::1]}, commonName : master-3
+192.168.4.114:22	2026-03-03T02:57:08 info sa.key sa.pub already exist
+192.168.4.114:22	[preflight] Running pre-flight checks
+192.168.4.114:22	[preflight] Reading configuration from the cluster...
+192.168.4.114:22	[preflight] FYI: You can look at this config file with 'kubectl -n kube-system get cm kubeadm-config -o yaml'
+192.168.4.114:22	W0303 02:57:10.975803   30239 utils.go:69] The recommended value for "healthzBindAddress" in "KubeletConfiguration" is: 127.0.0.1; the provided value is: 0.0.0.0
+192.168.4.114:22	[preflight] Running pre-flight checks before initializing the new control plane instance
+192.168.4.114:22	[preflight] Pulling images required for setting up a Kubernetes cluster
+192.168.4.114:22	[preflight] This might take a minute or two, depending on the speed of your internet connection
+192.168.4.114:22	[preflight] You can also perform this action in beforehand using 'kubeadm config images pull'
+192.168.4.114:22	W0303 02:57:11.043500   30239 checks.go:835] detected that the sandbox image "sealos.hub:5000/pause:3.9" of the container runtime is inconsistent with that used by kubeadm. It is recommended that using "registry.k8s.io/pause:3.9" as the CRI sandbox image.
+192.168.4.114:22	[download-certs] Downloading the certificates in Secret "kubeadm-certs" in the "kube-system" Namespace
+192.168.4.114:22	[download-certs] Saving the certificates to the folder: "/etc/kubernetes/pki"
+192.168.4.114:22	[certs] Using certificateDir folder "/etc/kubernetes/pki"
+192.168.4.114:22	[certs] Using the existing "apiserver" certificate and key
+192.168.4.114:22	[certs] Using the existing "apiserver-kubelet-client" certificate and key
+192.168.4.114:22	[certs] Using the existing "front-proxy-client" certificate and key
+192.168.4.114:22	[certs] Using the existing "etcd/server" certificate and key
+192.168.4.114:22	[certs] Using the existing "etcd/healthcheck-client" certificate and key
+192.168.4.114:22	[certs] Using the existing "apiserver-etcd-client" certificate and key
+192.168.4.114:22	[certs] Using the existing "etcd/peer" certificate and key
+192.168.4.114:22	[certs] Valid certificates and keys now exist in "/etc/kubernetes/pki"
+192.168.4.114:22	[certs] Using the existing "sa" key
+192.168.4.114:22	[kubeconfig] Generating kubeconfig files
+192.168.4.114:22	[kubeconfig] Using kubeconfig folder "/etc/kubernetes"
+192.168.4.114:22	[kubeconfig] Using existing kubeconfig file: "/etc/kubernetes/admin.conf"
+192.168.4.114:22	W0303 02:57:15.279184   30239 kubeconfig.go:273] a kubeconfig file "/etc/kubernetes/controller-manager.conf" exists already but has an unexpected API Server URL: expected: https://192.168.4.114:6443, got: https://apiserver.cluster.local:6443
+192.168.4.114:22	[kubeconfig] Using existing kubeconfig file: "/etc/kubernetes/controller-manager.conf"
+192.168.4.114:22	W0303 02:57:15.854882   30239 kubeconfig.go:273] a kubeconfig file "/etc/kubernetes/scheduler.conf" exists already but has an unexpected API Server URL: expected: https://192.168.4.114:6443, got: https://apiserver.cluster.local:6443
+192.168.4.114:22	[kubeconfig] Using existing kubeconfig file: "/etc/kubernetes/scheduler.conf"
+192.168.4.114:22	[control-plane] Using manifest folder "/etc/kubernetes/manifests"
+192.168.4.114:22	[control-plane] Creating static Pod manifest for "kube-apiserver"
+192.168.4.114:22	[control-plane] Creating static Pod manifest for "kube-controller-manager"
+192.168.4.114:22	[control-plane] Creating static Pod manifest for "kube-scheduler"
+192.168.4.114:22	[check-etcd] Checking that the etcd cluster is healthy
+192.168.4.114:22	[kubelet-start] Writing kubelet configuration to file "/var/lib/kubelet/config.yaml"
+192.168.4.114:22	[kubelet-start] Writing kubelet environment file with flags to file "/var/lib/kubelet/kubeadm-flags.env"
+192.168.4.114:22	[kubelet-start] Starting the kubelet
+192.168.4.114:22	[kubelet-start] Waiting for the kubelet to perform the TLS Bootstrap...
+192.168.4.114:22	[etcd] Announced new etcd member joining to the existing etcd cluster
+192.168.4.114:22	[etcd] Creating static Pod manifest for "etcd"
+192.168.4.114:22	{"level":"warn","ts":"2026-03-03T02:57:19.230575Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000178e00/192.168.4.113:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.114:22	{"level":"warn","ts":"2026-03-03T02:57:19.336526Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000178e00/192.168.4.113:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.114:22	{"level":"warn","ts":"2026-03-03T02:57:19.500146Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000178e00/192.168.4.113:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.114:22	{"level":"warn","ts":"2026-03-03T02:57:19.739029Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000178e00/192.168.4.113:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.114:22	{"level":"warn","ts":"2026-03-03T02:57:20.084594Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000178e00/192.168.4.113:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.114:22	{"level":"warn","ts":"2026-03-03T02:57:20.642849Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000178e00/192.168.4.113:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.114:22	{"level":"warn","ts":"2026-03-03T02:57:21.467481Z","logger":"etcd-client","caller":"v3/retry_interceptor.go:62","msg":"retrying of unary invoker failed","target":"etcd-endpoints://0xc000178e00/192.168.4.113:2379","attempt":0,"error":"rpc error: code = FailedPrecondition desc = etcdserver: can only promote a learner member which is in sync with leader"}
+192.168.4.114:22	[etcd] Waiting for the new etcd member to join the cluster. This can take up to 40s
+192.168.4.114:22	The 'update-status' phase is deprecated and will be removed in a future release. Currently it performs no operation
+192.168.4.114:22	[mark-control-plane] Marking the node master-3 as control-plane by adding the labels: [node-role.kubernetes.io/control-plane node.kubernetes.io/exclude-from-external-load-balancers]
+192.168.4.114:22	[mark-control-plane] Marking the node master-3 as control-plane by adding the taints [node-role.kubernetes.io/control-plane:NoSchedule]
+192.168.4.114:22	
+192.168.4.114:22	This node has joined the cluster and a new control plane instance was created:
+192.168.4.114:22	
+192.168.4.114:22	* Certificate signing request was sent to apiserver and approval was received.
+192.168.4.114:22	* The Kubelet was informed of the new secure connection details.
+192.168.4.114:22	* Control plane label and taint were applied to the new node.
+192.168.4.114:22	* The Kubernetes control plane instances scaled up.
+192.168.4.114:22	* A new etcd member was added to the local/stacked etcd cluster.
+192.168.4.114:22	
+192.168.4.114:22	To start administering your cluster from this node, you need to run the following as a regular user:
+192.168.4.114:22	
+192.168.4.114:22		mkdir -p $HOME/.kube
+192.168.4.114:22		sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+192.168.4.114:22		sudo chown $(id -u):$(id -g) $HOME/.kube/config
+192.168.4.114:22	
+192.168.4.114:22	Run 'kubectl get nodes' to see this node join the cluster.
+192.168.4.114:22	
+192.168.4.114:22	2026-03-03T02:57:23 info domain apiserver.cluster.local delete success
+192.168.4.114:22	2026-03-03T02:57:23 info domain apiserver.cluster.local:192.168.4.114 append success
+2026-03-03T02:57:24 info succeeded in joining 192.168.4.114:22 as master
+2026-03-03T02:57:24 info [192.168.4.115:22 192.168.4.116:22 192.168.4.117:22] will be added as worker
+2026-03-03T02:57:24 info fetch certSANs from kubeadm configmap
+2026-03-03T02:57:24 info start to join 192.168.4.117:22 as worker
+2026-03-03T02:57:24 info start to copy kubeadm join config to node: 192.168.4.117:22
+2026-03-03T02:57:24 info start to join 192.168.4.115:22 as worker
+2026-03-03T02:57:24 info start to join 192.168.4.116:22 as worker
+2026-03-03T02:57:25 warn load rootfs kubeadm config error: Process exited with status 1, using default rootfs kubeadm config
+2026-03-03T02:57:25 info using v1beta3 kubeadm config
+2026-03-03T02:57:25 info run ipvs once module: 192.168.4.117:221/1, 498 it/s)
+2026-03-03T02:57:25 info start to copy kubeadm join config to node: 192.168.4.115:22
+2026-03-03T02:57:25 warn load rootfs kubeadm config error: Process exited with status 1, using default rootfs kubeadm config
+192.168.4.117:22	2026-03-03T02:57:25 info Trying to add route
+192.168.4.117:22	2026-03-03T02:57:25 info success to set route.(host:10.103.97.2, gateway:192.168.4.117)
+2026-03-03T02:57:25 info start join node: 192.168.4.117:22
+192.168.4.117:22	[preflight] Running pre-flight checks
+192.168.4.117:22	[preflight] Reading configuration from the cluster...
+192.168.4.117:22	[preflight] FYI: You can look at this config file with 'kubectl -n kube-system get cm kubeadm-config -o yaml'
+192.168.4.117:22	W0303 02:57:26.390714   32482 utils.go:69] The recommended value for "healthzBindAddress" in "KubeletConfiguration" is: 127.0.0.1; the provided value is: 0.0.0.0
+192.168.4.117:22	[kubelet-start] Writing kubelet configuration to file "/var/lib/kubelet/config.yaml"
+192.168.4.117:22	[kubelet-start] Writing kubelet environment file with flags to file "/var/lib/kubelet/kubeadm-flags.env"
+192.168.4.117:22	[kubelet-start] Starting the kubelet
+2026-03-03T02:57:26 info using v1beta3 kubeadm config
+2026-03-03T02:57:26 info run ipvs once module: 192.168.4.115:221/1, 547 it/s)
+2026-03-03T02:57:26 info start to copy kubeadm join config to node: 192.168.4.116:22
+2026-03-03T02:57:26 warn load rootfs kubeadm config error: Process exited with status 1, using default rootfs kubeadm config
+192.168.4.115:22	2026-03-03T02:57:26 info Trying to add route
+192.168.4.115:22	2026-03-03T02:57:26 info success to set route.(host:10.103.97.2, gateway:192.168.4.115)
+2026-03-03T02:57:26 info start join node: 192.168.4.115:22
+192.168.4.117:22	[kubelet-start] Waiting for the kubelet to perform the TLS Bootstrap...
+192.168.4.115:22	[preflight] Running pre-flight checks
+192.168.4.115:22	[preflight] Reading configuration from the cluster...
+192.168.4.115:22	[preflight] FYI: You can look at this config file with 'kubectl -n kube-system get cm kubeadm-config -o yaml'
+192.168.4.115:22	W0303 02:57:27.187613   32771 utils.go:69] The recommended value for "healthzBindAddress" in "KubeletConfiguration" is: 127.0.0.1; the provided value is: 0.0.0.0
+2026-03-03T02:57:27 info using v1beta3 kubeadm config
+192.168.4.115:22	[kubelet-start] Writing kubelet configuration to file "/var/lib/kubelet/config.yaml"
+192.168.4.115:22	[kubelet-start] Writing kubelet environment file with flags to file "/var/lib/kubelet/kubeadm-flags.env"
+192.168.4.115:22	[kubelet-start] Starting the kubelet
+2026-03-03T02:57:27 info run ipvs once module: 192.168.4.116:221/1, 462 it/s)
+192.168.4.116:22	2026-03-03T02:57:27 info Trying to add route
+192.168.4.116:22	2026-03-03T02:57:27 info success to set route.(host:10.103.97.2, gateway:192.168.4.116)
+2026-03-03T02:57:27 info start join node: 192.168.4.116:22
+192.168.4.115:22	[kubelet-start] Waiting for the kubelet to perform the TLS Bootstrap...
+192.168.4.116:22	[preflight] Running pre-flight checks
+192.168.4.116:22	[preflight] Reading configuration from the cluster...
+192.168.4.116:22	[preflight] FYI: You can look at this config file with 'kubectl -n kube-system get cm kubeadm-config -o yaml'
+192.168.4.116:22	W0303 02:57:28.132270   32420 utils.go:69] The recommended value for "healthzBindAddress" in "KubeletConfiguration" is: 127.0.0.1; the provided value is: 0.0.0.0
+192.168.4.116:22	[kubelet-start] Writing kubelet configuration to file "/var/lib/kubelet/config.yaml"
+192.168.4.116:22	[kubelet-start] Writing kubelet environment file with flags to file "/var/lib/kubelet/kubeadm-flags.env"
+192.168.4.116:22	[kubelet-start] Starting the kubelet
+192.168.4.117:22	
+192.168.4.117:22	This node has joined the cluster:
+192.168.4.117:22	* Certificate signing request was sent to apiserver and a response was received.
+192.168.4.117:22	* The Kubelet was informed of the new secure connection details.
+192.168.4.117:22	
+192.168.4.117:22	Run 'kubectl get nodes' on the control-plane to see this node join the cluster.
+192.168.4.117:22	
+2026-03-03T02:57:28 info succeeded in joining 192.168.4.117:22 as worker
+192.168.4.116:22	[kubelet-start] Waiting for the kubelet to perform the TLS Bootstrap...
+192.168.4.115:22	
+192.168.4.115:22	This node has joined the cluster:
+192.168.4.115:22	* Certificate signing request was sent to apiserver and a response was received.
+192.168.4.115:22	* The Kubelet was informed of the new secure connection details.
+192.168.4.115:22	
+192.168.4.115:22	Run 'kubectl get nodes' on the control-plane to see this node join the cluster.
+192.168.4.115:22	
+2026-03-03T02:57:29 info succeeded in joining 192.168.4.115:22 as worker
+192.168.4.116:22	
+192.168.4.116:22	This node has joined the cluster:
+192.168.4.116:22	* Certificate signing request was sent to apiserver and a response was received.
+192.168.4.116:22	* The Kubelet was informed of the new secure connection details.
+192.168.4.116:22	
+192.168.4.116:22	Run 'kubectl get nodes' on the control-plane to see this node join the cluster.
+192.168.4.116:22	
+2026-03-03T02:57:31 info succeeded in joining 192.168.4.116:22 as worker
+2026-03-03T02:57:31 info start to sync lvscare static pod to node: 192.168.4.117:22 master: [192.168.4.112:6443 192.168.4.113:6443 192.168.4.114:6443]
+2026-03-03T02:57:31 info start to sync lvscare static pod to node: 192.168.4.116:22 master: [192.168.4.112:6443 192.168.4.113:6443 192.168.4.114:6443]
+2026-03-03T02:57:31 info start to sync lvscare static pod to node: 192.168.4.115:22 master: [192.168.4.112:6443 192.168.4.113:6443 192.168.4.114:6443]
+192.168.4.116:22	2026-03-03T02:57:31 info generator lvscare static pod is success
+192.168.4.117:22	2026-03-03T02:57:31 info generator lvscare static pod is success
+192.168.4.115:22	2026-03-03T02:57:31 info generator lvscare static pod is success
+2026-03-03T02:57:31 info Executing pipeline RunGuest in CreateProcessor.
+192.168.4.112:22	Release "calico" does not exist. Installing it now.
+192.168.4.112:22	NAME: calico
+192.168.4.112:22	LAST DEPLOYED: Tue Mar  3 02:57:37 2026
+192.168.4.112:22	NAMESPACE: tigera-operator
+192.168.4.112:22	STATUS: deployed
+192.168.4.112:22	REVISION: 1
+192.168.4.112:22	TEST SUITE: None
+2026-03-03T02:57:39 info succeeded in creating a new cluster, enjoy it!
+2026-03-03T02:57:39 info                                                               
+      ___           ___           ___           ___       ___           ___
+     /\  \         /\  \         /\  \         /\__\     /\  \         /\  \
+    /::\  \       /::\  \       /::\  \       /:/  /    /::\  \       /::\  \
+   /:/\ \  \     /:/\:\  \     /:/\:\  \     /:/  /    /:/\:\  \     /:/\ \  \
+  _\:\~\ \  \   /::\~\:\  \   /::\~\:\  \   /:/  /    /:/  \:\  \   _\:\~\ \  \
+ /\ \:\ \ \__\ /:/\:\ \:\__\ /:/\:\ \:\__\ /:/__/    /:/__/ \:\__\ /\ \:\ \ \__\
+ \:\ \:\ \/__/ \:\~\:\ \/__/ \/__\:\/:/  / \:\  \    \:\  \ /:/  / \:\ \:\ \/__/
+  \:\ \:\__\    \:\ \:\__\        \::/  /   \:\  \    \:\  /:/  /   \:\ \:\__\
+   \:\/:/  /     \:\ \/__/        /:/  /     \:\  \    \:\/:/  /     \:\/:/  /
+    \::/  /       \:\__\         /:/  /       \:\__\    \::/  /       \::/  /
+     \/__/         \/__/         \/__/         \/__/     \/__/         \/__/
+
+                  Website: https://sealos.io/
+                  Address: github.com/labring/sealos
+                  Version: 5.1.1-1e312ad2c
